@@ -3,27 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>福袋挂机 · 安卓自动抢福袋 · 用户交流群</title>
-<meta name="description" content="抖音福袋自动挂机：自动找福袋、自动参与、到点回房开奖。安卓 8.0+，免 root，下载即用。用户交流群二维码在这里。">
+<title>福袋挂机 · 抖音 / 极速版 / 快手自动抢福袋 · 用户交流群</title>
+<meta name="description" content="新版 0.7.107：首页三层跑法（先选平台 → 再选跑法 → 点开始挂机），支持抖音原版、抖音极速版和快手；自动找福袋、自动参与、到点回房开奖。安卓 8.0+，免 root，下载即用。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧧</text></svg>">
 <style>
 :root{--ink:#0d1024;--body:#4b5169;--muted:#8a90a8;--brand:#5b4bff;--line:#e9eaf3;--soft:#f7f7fc}
 *{box-sizing:border-box}
-body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--body);background:#fff}
+body{margin:0;font:16px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--body);background:#fff}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:980px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);z-index:9}
 .nav{display:flex;align-items:center;gap:10px;height:60px;font-weight:800;color:var(--ink)}
 .nav .m{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(140deg,#6d5bff,#9b6bff);font-size:15px}
 h1{font-size:clamp(26px,4.6vw,40px);line-height:1.2;color:var(--ink);margin:0 0 12px}
-.hero{padding:46px 0 8px}
-.lead{max-width:560px}
+h2{color:var(--ink);font-size:clamp(21px,3vw,27px);margin:0 0 10px}
+h3{color:var(--ink)}
+.hero{padding:42px 0 8px}
+.badge{display:inline-block;font-size:13px;font-weight:700;color:#4636e0;background:#eeecff;border-radius:999px;padding:5px 12px;margin-bottom:14px}
+.lead{max-width:620px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--brand);color:#fff;font-weight:700;padding:13px 22px;border-radius:12px;box-shadow:0 8px 20px rgba(91,75,255,.25)}
 .btn.g{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none;font-weight:600}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.sec{padding:40px 0}
-.sec h2{color:var(--ink);font-size:clamp(21px,3vw,27px);margin:0 0 8px}
-.community{margin:34px 0;border-radius:22px;background:#0b0d1a;color:#a9aec7;display:grid;grid-template-columns:1.1fr .9fr;gap:26px;padding:30px;align-items:start}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.sec{padding:36px 0;border-top:1px solid var(--line)}
+.sec.soft{background:var(--soft)}
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+.shot{background:#fff;border:1px solid var(--line);border-radius:20px;padding:10px;box-shadow:0 14px 34px rgba(24,20,80,.12);max-width:260px;margin:0 auto}
+.shot img{width:100%;height:auto;border-radius:12px;display:block}
+.steps{padding-left:20px;margin:12px 0 0}
+.steps li{margin:10px 0}
+.steps b{color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.card{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff}
+.card h3{margin:0 0 4px;font-size:15.5px}
+.card p{margin:4px 0 0;font-size:13.5px;color:var(--body)}
+.community{margin:0 0 10px;border-radius:22px;background:#0b0d1a;color:#a9aec7;display:grid;grid-template-columns:1.1fr .9fr;gap:26px;padding:30px;align-items:start}
 .community h2{color:#fff;margin:14px 0 10px}
 .community .ey{display:inline-block;font-size:12.5px;font-weight:600;color:#c4b2ff;background:rgba(139,92,246,.18);border:1px solid rgba(139,92,246,.3);padding:5px 11px;border-radius:999px}
 .community ul{padding-left:18px;margin:14px 0 0}
@@ -33,49 +46,79 @@ h1{font-size:clamp(26px,4.6vw,40px);line-height:1.2;color:var(--ink);margin:0 0 
 .qr .cap{color:#dfe2f2;font-size:13px;margin-top:10px}
 .plans{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
 .plan{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--soft)}
-.plan h3{margin:0 0 4px;font-size:15px;color:var(--ink)}
+.plan h3{margin:0 0 4px;font-size:15px}
 .plan b{font-size:22px;color:var(--ink)}
 .plan p{margin:6px 0 0;font-size:12.5px;color:var(--muted)}
 .links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin-top:8px}
 .links a{border-bottom:1px dashed #cfcbf7;color:var(--brand)}
 footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color:#a6abc0}
-@media (max-width:760px){.community{grid-template-columns:1fr;padding:22px}.plans{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.split{grid-template-columns:1fr}.community{grid-template-columns:1fr;padding:22px}.cards{grid-template-columns:1fr}.plans{grid-template-columns:1fr 1fr}.shot{max-width:240px}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页</span></div></header>
+<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页 · 0.7.107</span></div></header>
 <main>
 <div class="wrap">
   <section class="hero">
+    <span class="badge">新版 0.7.107 · 支持抖音原版 / 极速版 / 快手</span>
     <h1>手机插上电<br>福袋它自己去抢</h1>
-    <p class="lead">自动扫房找福袋 → 按提示做任务参与 → 记倒计时 → 到点自动回房开奖。安卓 8.0 以上，免 root，下载即用，注册自动送 3 天全功能。</p>
+    <p class="lead">首页先选平台（抖音原版 / 抖音极速版 / 快手），再选一套跑法，点「开始挂机」就自动扫房找福袋、参与、记倒计时、到点回房开奖。安卓 8.0 以上，免 root，下载即用，注册自动送 3 天全功能。</p>
     <div class="actions">
-      <a class="btn" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-arm64-v8a-release.apk">下载安卓版 APK</a>
+      <a class="btn" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-arm64-v8a-release.apk">下载安卓版 APK（22.2 MB）</a>
       <a class="btn g" href="https://fudaiguaji.com">打开官网 fudaiguaji.com</a>
     </div>
-    <p style="font-size:13px;color:#8a90a8;margin-top:12px">安装时提示「未知来源 / 风险应用」属正常，点「仍要安装」；老手机或模拟器用 <a href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk" style="color:#5b4bff">通用包</a>。</p>
+    <p style="font-size:13px;color:#8a90a8;margin-top:12px">安装时提示「未知来源 / 风险应用」属正常，点「仍要安装」；老手机或模拟器用 <a href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk" style="color:#5b4bff">通用包（50.8 MB）</a>。</p>
   </section>
 
-  <section class="community">
-    <div>
-      <span class="ey">用户交流群</span>
-      <h2>用的人都在群里<br>卡住了一句话就有人回</h2>
-      <ul>
-        <li><b style="color:#fff">免费时长兑换码</b>：群里不定期发，先到先得</li>
-        <li><b style="color:#fff">新版优先体验</b>：新功能先发群，稳了再上官网</li>
-        <li><b style="color:#fff">跑不起来直接问</b>：截图或诊断包丢群里就行</li>
-      </ul>
-      <p style="margin-top:16px;font-size:13px;color:#8c93ad">群二维码由官网后台维护，7 天自动换一张；扫不进来说明群满了，加微信 <b style="color:#dfe2f2">IDONTKOWE</b>。</p>
+  <section class="sec soft" style="border-radius:22px;padding:26px 24px;margin-top:14px">
+    <h2>新版首页：平台 → 跑法 → 开始挂机</h2>
+    <div class="split">
+      <div>
+        <ol class="steps">
+          <li><b>先选平台</b>：抖音原版 / 抖音极速版 / 快手，首页会检测本机可用平台。抖音原版与极速版共用抖音跑法；快手使用独立简化跑法（搜索「抢福袋」→ 直播卡片 → 右上「好运来」面板）。</li>
+          <li><b>再选跑法</b>：点胶囊切换跑法，<b>长按胶囊进入「跑法编辑页」</b>；单间/多间、随机/指定直播间（可贴分享链接）、关注页/直播页入口、同时盯几场、参与范围、人数上限、奖品白/黑名单、极致/养号都在编辑页里。</li>
+          <li><b>最后点开始</b>：每个平台各存各的跑法，切平台不互相覆盖；运行中切平台会先确认并重启挂机。</li>
+        </ol>
+        <p style="margin-top:12px;font-size:13.5px;color:#8a90a8">「设置」只留开机自启和高级设置；工程参数、调试、校准、诊断都收进「高级设置」。</p>
+      </div>
+      <div class="shot"><img src="assets/shot-home.png" alt="0.7.107 首页：平台 → 跑法 → 开始挂机" width="1200" height="2000" loading="lazy"></div>
     </div>
-    <div class="qr">
-      <a href="https://fudaiguaji.com/#community"><img src="https://fudaiguaji.com/community/qr.png" alt="福袋挂机 · 用户交流群二维码" loading="lazy"></a>
-      <div class="cap">微信扫码进群 · 群满或过期点图片看最新码</div>
+  </section>
+
+  <section class="sec">
+    <h2>功能亮点</h2>
+    <div class="cards">
+      <div class="card"><h3>自动扫房 + 自动参与</h3><p>进房先看有没有福袋，没有就退出下一个；关注、粉丝团、评论任务按提示做完再参与。</p></div>
+      <div class="card"><h3>到点自动回房开奖</h3><p>记着每个福袋的倒计时，时间到了自动回房领奖；中奖自动领取，实物只领 0 元包邮。</p></div>
+      <div class="card"><h3>多房间同时挂</h3><p>跑法里可选自动或固定 2–6 场同时盯，会员解锁多间并发，试用期也能用。</p></div>
+      <div class="card"><h3>页面跑偏自己退回</h3><p>修复直播页进房乱跳团购、侧边栏、小程序；能识别误入页面并自动返回直播间。</p></div>
+      <div class="card"><h3>奖品白/黑名单</h3><p>只抢想要的关键词，不相关的福袋直接跳过；人数上限、参与范围也能在跑法里设置。</p></div>
+      <div class="card"><h3>悬浮球与诊断包</h3><p>半透明悬浮球随时暂停/继续、切跑法、看战绩；遇到问题一键上传日志和截图。</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="community">
+      <div>
+        <span class="ey">用户交流群</span>
+        <h2>用的人都在群里<br>卡住了一句话就有人回</h2>
+        <ul>
+          <li><b style="color:#fff">免费时长兑换码</b>：群里不定期发，先到先得</li>
+          <li><b style="color:#fff">新版优先体验</b>：新功能先发群，稳了再上官网</li>
+          <li><b style="color:#fff">跑不起来直接问</b>：截图或诊断包丢群里就行</li>
+        </ul>
+        <p style="margin-top:16px;font-size:13px;color:#8c93ad">群二维码由官网后台维护，7 天自动换一张；扫不进来说明群满了，加微信 <b style="color:#dfe2f2">IDONTKOWE</b>。</p>
+      </div>
+      <div class="qr">
+        <a href="https://fudaiguaji.com/#community"><img src="https://fudaiguaji.com/community/qr.png" alt="福袋挂机 · 用户交流群二维码" loading="lazy"></a>
+        <div class="cap">微信扫码进群 · 群满或过期点图片看最新码</div>
+      </div>
     </div>
   </section>
 
   <section class="sec">
     <h2>价格</h2>
-    <p style="margin:0 0 6px">会员走闲鱼下单，拿订单号回 App 激活（App 内不做在线支付）。</p>
+    <p style="margin:0 0 6px">会员走闲鱼下单，拿订单号回 App 激活（App 内不做在线支付）。免费版每天 60 分钟、单场挂机；会员不限时长、支持多间同时挂（最高 6 场）。</p>
     <div class="plans">
       <div class="plan"><h3>3 天试用</h3><b>¥0</b><p>注册自动到账，全功能</p></div>
       <div class="plan"><h3>月卡</h3><b>¥9.9</b><p>30 天</p></div>
