@@ -2,139 +2,551 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>福袋挂机 · 抖音 / 极速版 / 快手自动抢福袋 · 用户交流群</title>
-<meta name="description" content="新版 0.7.107：首页三层跑法（先选平台 → 再选跑法 → 点开始挂机），支持抖音原版、抖音极速版和快手；自动找福袋、自动参与、到点回房开奖。安卓 8.0+，免 root，下载即用。">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧧</text></svg>">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f5ef">
+<title>福袋挂机 · GitHub 镜像页 · 抖音 / 极速版 / 快手自动抢福袋</title>
+<meta name="description" content="福袋挂机 0.7.108 通用版：安卓全自动找福袋、自动参与、到点回房开奖，支持抖音原版、抖音极速版和快手；一个通用包兼容华为 / 鸿蒙 / 新老机型。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%235a4bff'/><path d='M14 21h36v8c-3 0-5 2-5 5s2 5 5 5v7H14v-7c3 0 5-2 5-5s-2-5-5-5z' fill='%23fff'/><circle cx='32' cy='30' r='7' fill='%23ff6b4a'/><path d='M28 30h8M32 26v8' stroke='%23fff' stroke-width='2.2' stroke-linecap='round'/></svg>">
 <style>
-:root{--ink:#0d1024;--body:#4b5169;--muted:#8a90a8;--brand:#5b4bff;--line:#e9eaf3;--soft:#f7f7fc}
-*{box-sizing:border-box}
-body{margin:0;font:16px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--body);background:#fff}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
-header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);z-index:9}
-.nav{display:flex;align-items:center;gap:10px;height:60px;font-weight:800;color:var(--ink)}
-.nav .m{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(140deg,#6d5bff,#9b6bff);font-size:15px}
-h1{font-size:clamp(26px,4.6vw,40px);line-height:1.2;color:var(--ink);margin:0 0 12px}
-h2{color:var(--ink);font-size:clamp(21px,3vw,27px);margin:0 0 10px}
-h3{color:var(--ink)}
-.hero{padding:42px 0 8px}
-.badge{display:inline-block;font-size:13px;font-weight:700;color:#4636e0;background:#eeecff;border-radius:999px;padding:5px 12px;margin-bottom:14px}
-.lead{max-width:620px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--brand);color:#fff;font-weight:700;padding:13px 22px;border-radius:12px;box-shadow:0 8px 20px rgba(91,75,255,.25)}
-.btn.g{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none;font-weight:600}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
-.sec{padding:36px 0;border-top:1px solid var(--line)}
-.sec.soft{background:var(--soft)}
-.split{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
-.shot{background:#fff;border:1px solid var(--line);border-radius:20px;padding:10px;box-shadow:0 14px 34px rgba(24,20,80,.12);max-width:260px;margin:0 auto}
-.shot img{width:100%;height:auto;border-radius:12px;display:block}
-.steps{padding-left:20px;margin:12px 0 0}
-.steps li{margin:10px 0}
-.steps b{color:var(--ink)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
-.card{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff}
-.card h3{margin:0 0 4px;font-size:15.5px}
-.card p{margin:4px 0 0;font-size:13.5px;color:var(--body)}
-.community{margin:0 0 10px;border-radius:22px;background:#0b0d1a;color:#a9aec7;display:grid;grid-template-columns:1.1fr .9fr;gap:26px;padding:30px;align-items:start}
-.community h2{color:#fff;margin:14px 0 10px}
-.community .ey{display:inline-block;font-size:12.5px;font-weight:600;color:#c4b2ff;background:rgba(139,92,246,.18);border:1px solid rgba(139,92,246,.3);padding:5px 11px;border-radius:999px}
-.community ul{padding-left:18px;margin:14px 0 0}
-.community li{margin:9px 0}
-.qr{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:12px;text-align:center}
-.qr img{width:100%;max-width:280px;height:auto;border-radius:12px;display:block;margin:0 auto}
-.qr .cap{color:#dfe2f2;font-size:13px;margin-top:10px}
-.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
-.plan{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--soft)}
-.plan h3{margin:0 0 4px;font-size:15px}
-.plan b{font-size:22px;color:var(--ink)}
-.plan p{margin:6px 0 0;font-size:12.5px;color:var(--muted)}
-.links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin-top:8px}
-.links a{border-bottom:1px dashed #cfcbf7;color:var(--brand)}
-footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color:#a6abc0}
-@media (max-width:760px){.split{grid-template-columns:1fr}.community{grid-template-columns:1fr;padding:22px}.cards{grid-template-columns:1fr}.plans{grid-template-columns:1fr 1fr}.shot{max-width:240px}}
+  :root{
+    --ink:#14121d;--body:#565264;--muted:#8b8699;--brand:#5a4bff;--brand-deep:#4334e0;
+    --brand-soft:#eeeaff;--coral:#ff6b4a;--mint:#12b76a;--paper:#f7f5ef;--line:rgba(20,18,29,.09);
+    --shadow-sm:0 2px 8px rgba(20,18,29,.04),0 10px 30px rgba(20,18,29,.05);
+    --shadow-md:0 22px 60px rgba(30,22,90,.12);
+    --font:-apple-system,BlinkMacSystemFont,"MiSans","HarmonyOS Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    --serif:"Songti SC","STSong","Noto Serif SC","SimSun",serif;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth;scroll-padding-top:92px}
+  body{margin:0;background:var(--paper);color:var(--body);font:16px/1.75 var(--font);-webkit-font-smoothing:antialiased}
+  h1,h2,h3{color:var(--ink);margin:0;line-height:1.2;letter-spacing:-.03em;font-weight:800}
+  p{margin:0}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font-family:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--brand-deep);background:rgba(90,75,255,.08);border:1px solid rgba(90,75,255,.14);font-size:12.5px;font-weight:700;letter-spacing:.04em;padding:6px 12px;border-radius:999px}
+  .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px rgba(90,75,255,.14)}
+  .eyebrow.light{color:#dcd7ff;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14)}
+  .eyebrow.light::before{background:#a99cff;box-shadow:0 0 0 3px rgba(169,156,255,.16)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,var(--brand) 0%,#7b5cff 100%);color:#fff;font-weight:700;font-size:15.5px;padding:14px 26px;border-radius:999px;border:0;cursor:pointer;box-shadow:0 12px 28px rgba(90,75,255,.26);transition:transform .18s ease,box-shadow .18s ease;line-height:1.2;text-align:center}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(90,75,255,.32)}
+  .btn.ghost{background:rgba(255,255,255,.78);color:var(--ink);border:1px solid rgba(20,18,29,.15);box-shadow:0 4px 16px rgba(20,18,29,.05)}
+  .btn.ghost:hover{background:#fff;border-color:rgba(90,75,255,.35)}
+  .btn.sm{padding:10px 20px;font-size:14px}
+  .ic{width:18px;height:18px;flex:none}
+  [hidden]{display:none !important}
+
+  .nav-wrap{position:sticky;top:14px;z-index:50;padding:0 20px}
+  .nav{max-width:1140px;margin:0 auto;height:66px;padding:0 12px 0 20px;display:flex;align-items:center;gap:20px;border-radius:999px;background:rgba(255,255,255,.84);border:1px solid rgba(20,18,29,.08);box-shadow:0 14px 38px rgba(20,18,29,.08);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%)}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);font-size:17px;letter-spacing:-.02em;flex:none}
+  .logo-mark{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(145deg,#6554ff,#8f63ff);box-shadow:0 6px 16px rgba(90,75,255,.3);flex:none}
+  .logo-mark svg{width:20px;height:20px}
+  .logo-ver{font-size:10.5px;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);padding:2px 7px;border-radius:999px}
+  .nav-links{display:flex;gap:4px;margin-left:8px;font-size:14px;font-weight:600;color:var(--ink);}
+  .nav-links a{padding:8px 12px;border-radius:999px}
+  .nav-links a:hover{background:var(--paper);color:var(--brand-deep)}
+  .nav-actions{margin-left:auto;display:flex;gap:8px;align-items:center}
+  .nav-actions .btn{padding:9px 16px;font-size:13.5px}
+
+  .hero{position:relative;overflow:hidden;padding:64px 0 98px;background:linear-gradient(180deg,#fbfaf6 0%,var(--paper) 100%)}
+  .hero::before{content:"";position:absolute;inset:0;opacity:.5;background-image:linear-gradient(rgba(20,18,29,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(20,18,29,.035) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),transparent 78%);mask-image:linear-gradient(to bottom,rgba(0,0,0,.9),transparent 78%);pointer-events:none}
+  .orb{position:absolute;border-radius:50%;pointer-events:none}
+  .orb.a{width:520px;height:520px;right:-120px;top:-170px;background:radial-gradient(circle,rgba(139,92,246,.20),transparent 68%)}
+  .orb.b{width:460px;height:460px;left:-160px;bottom:-190px;background:radial-gradient(circle,rgba(255,107,74,.14),transparent 68%)}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.04fr .96fr;gap:44px;align-items:center}
+  .hero h1{font-size:clamp(40px,5.2vw,68px);line-height:1.08;letter-spacing:-.05em;margin:22px 0 20px;font-weight:850}
+  .hero h1 .grad{background:linear-gradient(100deg,#4d3dff 0%,#7c55ff 48%,#ff6a55 118%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:16.5px;line-height:1.85;max-width:520px}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .hero-note{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;font-size:13px;color:var(--muted)}
+  .hero-note span{display:inline-flex;align-items:center;gap:6px}
+  .check{width:15px;height:15px;color:var(--mint);flex:none}
+  .hero-facts{display:flex;margin-top:32px}
+  .fact{padding:0 26px;border-left:1px solid rgba(20,18,29,.15)}
+  .fact:first-child{padding-left:0;border-left:0}
+  .fact b{display:block;font-size:24px;line-height:1.2;color:var(--ink);letter-spacing:-.03em}
+  .fact span{font-size:12.5px;color:var(--muted)}
+
+  .hero-stage{position:relative;min-height:590px;display:flex;align-items:center;justify-content:center}
+  .stage-back{position:absolute;width:420px;height:510px;border-radius:44px;background:linear-gradient(155deg,#e9e3ff 0%,#f8e9e3 58%,#fff 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.8),0 30px 70px rgba(56,40,120,.10);transform:rotate(-4deg)}
+  .device{position:relative;z-index:2;width:316px;padding:11px;border-radius:36px;background:linear-gradient(155deg,#29243f 0%,#100e1a 100%);box-shadow:0 44px 90px rgba(28,18,80,.30),0 10px 24px rgba(0,0,0,.16);transform:rotate(1.6deg)}
+  .device img{width:100%;height:auto;border-radius:26px;display:block;background:#f5f6fb}
+  .float-card{position:absolute;z-index:4;background:rgba(255,255,255,.93);border:1px solid rgba(20,18,29,.08);box-shadow:0 18px 46px rgba(28,20,80,.14);border-radius:18px;backdrop-filter:blur(14px)}
+  .fc-timer{top:58px;right:-4px;padding:12px 15px;display:flex;align-items:center;gap:11px}
+  .fc-ico{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-deep);flex:none}
+  .fc-ico svg{width:17px;height:17px}
+  .fc-timer b{display:block;font-size:12.5px;color:var(--ink);line-height:1.35}
+  .fc-timer span{font-size:11.5px;color:var(--muted);display:block}
+  .fc-timer em{font-style:normal;color:var(--brand-deep);font-weight:700}
+  .stamp{position:absolute;z-index:5;top:14px;left:20px;width:68px;height:68px;border-radius:22px;background:linear-gradient(145deg,#ff7455,#f0442d);color:#fff;display:grid;place-items:center;box-shadow:0 16px 34px rgba(240,68,45,.28);transform:rotate(-9deg)}
+  .stamp span{font-family:var(--serif);font-size:32px;font-weight:700;margin-top:-2px}
+
+  .strip-wrap{position:relative;z-index:6;margin-top:-46px;padding-bottom:8px}
+  .strip{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow-md);padding:18px 8px}
+  .strip-item{display:flex;align-items:center;gap:12px;padding:4px 20px;border-left:1px solid var(--line)}
+  .strip-item:first-child{border-left:0}
+  .strip-ico{width:36px;height:36px;border-radius:11px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;flex:none}
+  .strip-ico svg{width:17px;height:17px}
+  .strip-item b{display:block;font-size:13.5px;color:var(--ink);line-height:1.4}
+  .strip-item span{display:block;font-size:12px;color:var(--muted);line-height:1.45}
+
+  .section{padding:82px 0}
+  .section.white{background:#fff}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:36px}
+  .sec-head h2{font-size:clamp(28px,3.8vw,42px);margin-top:14px;letter-spacing:-.04em}
+  .sec-head p{max-width:340px;font-size:15px;color:var(--muted);line-height:1.8}
+
+  .bento{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+  .b-card{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px;transition:transform .2s ease,box-shadow .2s ease}
+  .b-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
+  .b-card .b-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .b-ico{width:34px;height:34px;border-radius:10px;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;color:var(--brand-deep);flex:none}
+  .b-ico svg{width:17px;height:17px}
+  .b-kicker{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .b-card h3{font-size:18px;margin-bottom:7px}
+  .b-card p{font-size:13.5px;line-height:1.75}
+  .span-7{grid-column:span 7}.span-5{grid-column:span 5}.span-4{grid-column:span 4}
+  .b-card.dark{background:radial-gradient(600px 300px at 90% 0%,rgba(139,92,246,.35),transparent 65%),linear-gradient(145deg,#1b1730 0%,#272048 100%);border-color:rgba(255,255,255,.08);color:#b9b4cc}
+  .b-card.dark h3{color:#fff}.b-card.dark p{color:#b9b4cc}
+  .b-card.dark .b-ico{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.10);color:#cfc4ff}
+  .b-card.dark .b-kicker{color:#a69ec8}
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+  .chips span{font-size:11.5px;font-weight:600;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:5px 10px}
+  .b-card.dark .chips span{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.11);color:#d5d0e6}
+  .update-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+  .update-list li{display:flex;gap:8px;font-size:13px;line-height:1.6}
+  .update-list svg{width:14px;height:14px;margin-top:4px;flex:none;color:#7ee2b1}
+
+  .showcase{display:grid;grid-template-columns:1.55fr .85fr;gap:22px}
+  .stage-card{position:relative;overflow:hidden;border-radius:28px;border:1px solid var(--line);background:radial-gradient(520px 300px at 86% 8%,rgba(255,107,74,.12),transparent 65%),radial-gradient(600px 360px at 12% 96%,rgba(90,75,255,.16),transparent 68%),linear-gradient(150deg,#f1edff 0%,#fbf1ea 100%);min-height:570px;display:grid;place-items:center;padding:26px}
+  .stage-tag{position:absolute;left:22px;top:20px;display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:700;color:var(--ink);background:rgba(255,255,255,.78);border:1px solid rgba(20,18,29,.07);border-radius:999px;padding:5px 10px;z-index:2}
+  .stage-tag i{width:6px;height:6px;border-radius:50%;background:var(--mint)}
+  .stage-inner{position:relative;width:100%;height:510px}
+  .shot-pane{margin:0;position:absolute;inset:0;display:grid;place-items:center;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .3s ease,transform .3s ease,visibility .3s}
+  .shot-pane.active{opacity:1;visibility:visible;transform:none}
+  .shot-pane img{max-width:100%;max-height:100%;width:auto;height:auto;border-radius:15px;box-shadow:0 28px 60px rgba(28,20,80,.20);border:1px solid rgba(255,255,255,.6);background:#fff}
+  .shot-tabs{display:grid;gap:12px}
+  .shot-tab{appearance:none;border:1px solid var(--line);background:#fff;border-radius:20px;padding:18px 19px;display:flex;gap:13px;align-items:flex-start;text-align:left;cursor:pointer;flex:1;transition:all .18s ease}
+  .shot-tab:hover{border-color:rgba(90,75,255,.26);transform:translateX(3px)}
+  .shot-tab .st-n{font-size:12px;font-weight:800;color:var(--muted);padding-top:2px;flex:none}
+  .shot-tab b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:3px}
+  .shot-tab span{display:block;font-size:12.5px;line-height:1.6;color:var(--muted)}
+  .shot-tab.active{background:linear-gradient(145deg,#1c1830,#2b2252);border-color:transparent;box-shadow:0 18px 40px rgba(28,20,80,.20)}
+  .shot-tab.active .st-n{color:#a99cff}.shot-tab.active b{color:#fff}.shot-tab.active span{color:#b9b3d0}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .step{padding:22px;border-radius:20px;background:var(--paper);border:1px solid var(--line)}
+  .step .sn{font-size:11.5px;font-weight:800;color:var(--brand-deep);background:var(--brand-soft);display:inline-flex;padding:4px 9px;border-radius:999px;margin-bottom:16px}
+  .step h3{font-size:16px;margin-bottom:6px}
+  .step p{font-size:13px;line-height:1.7}
+
+  .community-card{position:relative;overflow:hidden;border-radius:30px;border:1px solid rgba(20,18,29,.08);background:radial-gradient(620px 360px at 88% 8%,rgba(139,92,246,.16),transparent 66%),radial-gradient(520px 320px at 6% 96%,rgba(255,107,74,.13),transparent 66%),linear-gradient(145deg,#f2eeff 0%,#faf1ea 58%,#fff 100%);display:grid;grid-template-columns:1.06fr .94fr;gap:40px;align-items:center;padding:46px 48px;box-shadow:var(--shadow-sm)}
+  .community-card h2{font-size:clamp(26px,3.4vw,38px);margin:14px 0 10px}
+  .cm-lead{font-size:14.5px;line-height:1.8;max-width:460px}
+  .cm-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:9px;max-width:450px}
+  .cm-list li{display:flex;gap:11px;align-items:flex-start;padding:11px 13px;border-radius:14px;background:rgba(255,255,255,.68);border:1px solid rgba(20,18,29,.07)}
+  .cm-ico{width:32px;height:32px;border-radius:10px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;flex:none}
+  .cm-ico svg{width:16px;height:16px}
+  .cm-list b{display:block;color:var(--ink);font-size:13.5px}
+  .cm-list span{display:block;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .cm-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+  .cm-card{justify-self:center;width:100%;max-width:290px;padding:11px;border-radius:24px;background:#fff;border:1px solid var(--line);box-shadow:0 26px 60px rgba(30,22,90,.14);transform:rotate(1.4deg)}
+  .cm-badge{display:flex;align-items:center;justify-content:center;gap:7px;font-size:11.5px;font-weight:700;color:var(--brand-deep);padding:5px 2px 10px}
+  .cm-badge i{width:6px;height:6px;border-radius:50%;background:var(--mint)}
+  .cm-qr{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
+  .cm-qr img{width:100%;height:auto;display:block}
+  .cm-cap{text-align:center;font-size:11.5px;color:var(--muted);padding:10px 2px 3px}
+  .cm-copy-btn{display:block;margin:10px auto 0;appearance:none;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:12px;font-weight:600;color:var(--ink);cursor:pointer}
+
+  .price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .plan{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column}
+  .plan .tag{position:absolute;top:16px;right:16px;background:var(--brand-soft);color:var(--brand-deep);font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:999px}
+  .plan h3{font-size:16px}
+  .plan .sub{font-size:12px;color:var(--muted);margin-top:3px;min-height:18px}
+  .plan .money{font-size:32px;font-weight:850;color:var(--ink);letter-spacing:-.04em;margin-top:14px;line-height:1}
+  .plan .per{font-size:11.5px;color:var(--muted);min-height:17px;margin-top:4px}
+  .plan ul{list-style:none;margin:14px 0 18px;padding:14px 0 0;border-top:1px solid var(--line);font-size:12.5px;display:grid;gap:7px;flex:1}
+  .plan li{display:flex;gap:7px;line-height:1.5}
+  .plan li svg{width:13px;height:13px;color:var(--mint);flex:none;margin-top:3px}
+  .plan .btn{width:100%;padding:11px 12px;font-size:13.5px}
+  .plan.hot{background:radial-gradient(360px 220px at 100% 0%,rgba(139,92,246,.38),transparent 68%),linear-gradient(155deg,#1c1830 0%,#2a2350 100%);border-color:rgba(255,255,255,.08)}
+  .plan.hot h3,.plan.hot .money{color:#fff}
+  .plan.hot .sub,.plan.hot .per{color:#aaa3c6}
+  .plan.hot ul{color:#cbc5dd;border-top-color:rgba(255,255,255,.10)}
+  .plan.hot .tag{background:rgba(255,255,255,.12);color:#fff}
+  .plan.hot .btn{background:#fff;color:var(--ink)}
+  .price-note{text-align:center;margin-top:20px;font-size:12.5px;color:var(--muted)}
+
+  details{border:1px solid var(--line);border-radius:15px;background:#fff;margin-bottom:9px;padding:0 18px}
+  details[open]{border-color:rgba(90,75,255,.25);box-shadow:var(--shadow-sm)}
+  summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;position:relative;color:var(--ink);font-weight:650;font-size:14.5px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:2px;top:50%;transform:translateY(-50%);color:var(--brand);font-weight:500;font-size:20px;line-height:1}
+  details[open] summary::after{content:"×"}
+  .ans{padding:0 0 16px;font-size:13.5px;line-height:1.8}
+
+  .cta-box{position:relative;overflow:hidden;border-radius:30px;padding:46px 48px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;background:radial-gradient(560px 320px at 92% 0%,rgba(139,92,246,.42),transparent 68%),radial-gradient(420px 260px at 0% 100%,rgba(255,107,74,.20),transparent 66%),linear-gradient(145deg,#19152d 0%,#27214a 100%);box-shadow:0 30px 70px rgba(28,20,80,.24)}
+  .cta-box::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);background-size:22px 22px;opacity:.45;pointer-events:none}
+  .cta-copy{position:relative}
+  .cta-copy h2{color:#fff;font-size:clamp(27px,3.5vw,40px);margin:14px 0 10px;letter-spacing:-.04em}
+  .cta-copy p{color:#b9b3d0;font-size:14.5px;line-height:1.8;max-width:430px}
+  .dl-panel{position:relative;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:22px;padding:18px}
+  .dl-panel .btn{width:100%;background:#fff;color:var(--ink);box-shadow:0 14px 30px rgba(0,0,0,.22)}
+  .dl-head{display:flex;align-items:center;gap:11px;margin-bottom:14px}
+  .dl-file{width:40px;height:40px;border-radius:11px;background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;font-size:10.5px;font-weight:800;flex:none}
+  .dl-head b{display:block;color:#fff;font-size:14px}
+  .dl-head span{display:block;color:#aaa3c6;font-size:11.5px}
+  .dl-alt{text-align:center;margin-top:12px;font-size:12px;color:#bcb6d3}
+  .dl-alt a{color:#d8d3ea;border-bottom:1px dashed rgba(255,255,255,.28)}
+  .dl-tip{text-align:center;font-size:11px;color:#918bad;margin-top:10px}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 40px;font-size:12.5px;color:var(--muted)}
+  .foot-in{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+  .foot-links{display:flex;gap:18px;flex-wrap:wrap}
+  .foot-links a:hover{color:var(--brand-deep)}
+  .foot-note{margin-top:16px;font-size:11.5px;color:#a5a0b1;line-height:1.75;max-width:800px}
+
+  @media (max-width:1000px){
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .hero .lead{max-width:640px}
+    .hero-stage{min-height:560px}
+    .nav-links{display:none}
+    .bento{grid-template-columns:repeat(6,1fr)}
+    .span-7,.span-5{grid-column:span 6}.span-4{grid-column:span 3}
+    .showcase{grid-template-columns:1fr}
+    .shot-tabs{grid-template-columns:repeat(3,1fr)}
+    .shot-tab{flex-direction:column;gap:8px}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .community-card{grid-template-columns:1fr;padding:36px}
+    .cm-card{order:-1;transform:none}
+    .price-grid{grid-template-columns:repeat(2,1fr)}
+    .cta-box{grid-template-columns:1fr;padding:36px}
+  }
+  @media (max-width:720px){
+    .wrap{padding:0 18px}
+    .nav-wrap{top:8px;padding:0 12px}.nav{height:58px;padding:0 8px 0 14px;gap:8px}.logo{font-size:15.5px}.logo-ver{display:none}
+    .nav-actions .btn{padding:8px 13px;font-size:12.5px}.nav-actions .btn.ghost{display:none}
+    .hero{padding:40px 0 86px}.hero h1{font-size:clamp(36px,10.5vw,54px)}
+    .hero-actions{flex-direction:column;align-items:stretch}.hero-actions .btn{width:100%}
+    .hero-facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:26px}
+    .fact{padding:0 12px}.fact:first-child{padding-left:0}.fact b{font-size:18px}.fact span{font-size:11px;line-height:1.4;display:block}
+    .hero-stage{min-height:480px;transform:scale(.88);transform-origin:center top;margin-bottom:-50px}
+    .device{width:288px}.stage-back{width:370px;height:440px}
+    .float-card.fc-timer{right:-16px}.stamp{left:2px}
+    .strip-wrap{margin-top:-24px}.strip{grid-template-columns:1fr 1fr;padding:10px;gap:2px}.strip-item{border-left:0;padding:9px 8px;align-items:flex-start}.strip-ico{width:30px;height:30px}.strip-item b{font-size:12.5px}.strip-item span{font-size:11px}
+    .section{padding:60px 0}.sec-head{flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:26px}.sec-head h2{font-size:28px}.sec-head p{max-width:none}
+    .bento{grid-template-columns:1fr}.span-7,.span-5,.span-4{grid-column:span 1}.b-card{padding:22px}
+    .stage-card{min-height:430px;padding:16px}.stage-inner{height:390px}
+    .shot-tabs{grid-template-columns:1fr}.shot-tab{flex-direction:row}
+    .steps{grid-template-columns:1fr}.step{padding:18px}
+    .community-card{padding:26px 18px;gap:24px;border-radius:24px}.cm-card{max-width:270px}
+    .price-grid{grid-template-columns:1fr}.plan{padding:20px}
+    .cta-box{padding:28px 18px;border-radius:24px}.dl-panel{padding:14px}
+    .foot-in{flex-direction:column;align-items:flex-start}
+  }
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页 · 0.7.107</span></div></header>
-<main>
-<div class="wrap">
-  <section class="hero">
-    <span class="badge">新版 0.7.107 · 支持抖音原版 / 极速版 / 快手</span>
-    <h1>手机插上电<br>福袋它自己去抢</h1>
-    <p class="lead">首页先选平台（抖音原版 / 抖音极速版 / 快手），再选一套跑法，点「开始挂机」就自动扫房找福袋、参与、记倒计时、到点回房开奖。安卓 8.0 以上，免 root，下载即用，注册自动送 3 天全功能。</p>
-    <div class="actions">
-      <a class="btn" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-arm64-v8a-release.apk">下载安卓版 APK（22.2 MB）</a>
-      <a class="btn g" href="https://fudaiguaji.com">打开官网 fudaiguaji.com</a>
-    </div>
-    <p style="font-size:13px;color:#8a90a8;margin-top:12px">安装时提示「未知来源 / 风险应用」属正常，点「仍要安装」；老手机或模拟器用 <a href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk" style="color:#5b4bff">通用包（50.8 MB）</a>。</p>
-  </section>
 
-  <section class="sec soft" style="border-radius:22px;padding:26px 24px;margin-top:14px">
-    <h2>新版首页：平台 → 跑法 → 开始挂机</h2>
-    <div class="split">
-      <div>
-        <ol class="steps">
-          <li><b>先选平台</b>：抖音原版 / 抖音极速版 / 快手，首页会检测本机可用平台。抖音原版与极速版共用抖音跑法；快手使用独立简化跑法（搜索「抢福袋」→ 直播卡片 → 右上「好运来」面板）。</li>
-          <li><b>再选跑法</b>：点胶囊切换跑法，<b>长按胶囊进入「跑法编辑页」</b>；单间/多间、随机/指定直播间（可贴分享链接）、关注页/直播页入口、同时盯几场、参与范围、人数上限、奖品白/黑名单、极致/养号都在编辑页里。</li>
-          <li><b>最后点开始</b>：每个平台各存各的跑法，切平台不互相覆盖；运行中切平台会先确认并重启挂机。</li>
-        </ol>
-        <p style="margin-top:12px;font-size:13.5px;color:#8a90a8">「设置」只留开机自启和高级设置；工程参数、调试、校准、诊断都收进「高级设置」。</p>
-      </div>
-      <div class="shot"><img src="assets/shot-home.png" alt="0.7.107 首页：平台 → 跑法 → 开始挂机" width="1200" height="2000" loading="lazy"></div>
-    </div>
-  </section>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v9h14v-9"/><path d="M12 8C10.5 4 6 4 6 6.5S9.5 8 12 8Zm0 0c1.5-4 6-4 6-1.5S14.5 8 12 8Z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.2 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 18 9 5 9-5"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-7"/><path d="M2 8h20v4H2z"/><path d="M12 8v12"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="15" width="7" height="7" rx="1.5"/><path d="M14 18.5h7M17.5 15v7"/></symbol>
+</svg>
 
-  <section class="sec">
-    <h2>功能亮点</h2>
-    <div class="cards">
-      <div class="card"><h3>自动扫房 + 自动参与</h3><p>进房先看有没有福袋，没有就退出下一个；关注、粉丝团、评论任务按提示做完再参与。</p></div>
-      <div class="card"><h3>到点自动回房开奖</h3><p>记着每个福袋的倒计时，时间到了自动回房领奖；中奖自动领取，实物只领 0 元包邮。</p></div>
-      <div class="card"><h3>多房间同时挂</h3><p>跑法里可选自动或固定 2–6 场同时盯，会员解锁多间并发，试用期也能用。</p></div>
-      <div class="card"><h3>页面跑偏自己退回</h3><p>修复直播页进房乱跳团购、侧边栏、小程序；能识别误入页面并自动返回直播间。</p></div>
-      <div class="card"><h3>奖品白/黑名单</h3><p>只抢想要的关键词，不相关的福袋直接跳过；人数上限、参与范围也能在跑法里设置。</p></div>
-      <div class="card"><h3>悬浮球与诊断包</h3><p>半透明悬浮球随时暂停/继续、切跑法、看战绩；遇到问题一键上传日志和截图。</p></div>
+<div class="nav-wrap">
+  <header class="nav">
+    <a class="logo" href="#top">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="14" rx="3" fill="#fff"/><circle cx="12" cy="11.5" r="3.4" fill="#ff6b4a"/><path d="M10.4 11.5h3.2M12 9.9v3.2" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/></svg></span>
+      福袋挂机 <span class="logo-ver">GitHub 镜像 · 0.7.108</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#highlights">更新</a>
+      <a href="#shots">界面</a>
+      <a href="#community">交流群</a>
+      <a href="#pricing">价格</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn ghost sm" href="https://fudaiguaji.com" target="_blank" rel="noopener">官网 ↗</a>
+      <a class="btn sm" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk">免费下载</a>
     </div>
-  </section>
-
-  <section class="sec">
-    <div class="community">
-      <div>
-        <span class="ey">用户交流群</span>
-        <h2>用的人都在群里<br>卡住了一句话就有人回</h2>
-        <ul>
-          <li><b style="color:#fff">免费时长兑换码</b>：群里不定期发，先到先得</li>
-          <li><b style="color:#fff">新版优先体验</b>：新功能先发群，稳了再上官网</li>
-          <li><b style="color:#fff">跑不起来直接问</b>：截图或诊断包丢群里就行</li>
-        </ul>
-        <p style="margin-top:16px;font-size:13px;color:#8c93ad">群二维码由官网后台维护，7 天自动换一张；扫不进来说明群满了，加微信 <b style="color:#dfe2f2">IDONTKOWE</b>。</p>
-      </div>
-      <div class="qr">
-        <a href="https://fudaiguaji.com/#community"><img src="https://fudaiguaji.com/community/qr.png" alt="福袋挂机 · 用户交流群二维码" loading="lazy"></a>
-        <div class="cap">微信扫码进群 · 群满或过期点图片看最新码</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <h2>价格</h2>
-    <p style="margin:0 0 6px">会员走闲鱼下单，拿订单号回 App 激活（App 内不做在线支付）。免费版每天 60 分钟、单场挂机；会员不限时长、支持多间同时挂（最高 6 场）。</p>
-    <div class="plans">
-      <div class="plan"><h3>3 天试用</h3><b>¥0</b><p>注册自动到账，全功能</p></div>
-      <div class="plan"><h3>月卡</h3><b>¥9.9</b><p>30 天</p></div>
-      <div class="plan"><h3>季卡</h3><b>¥25</b><p>90 天，折合 ¥8.3/月</p></div>
-      <div class="plan"><h3>年卡</h3><b>¥78</b><p>365 天，折合 ¥6.5/月</p></div>
-    </div>
-    <div class="links" style="margin-top:18px">
-      <a href="https://github.com/tomato010316/guaji-releases/releases">历史版本 Releases</a>
-      <a href="https://github.com/tomato010316/guaji-releases">仓库首页 / 完整说明</a>
-      <a href="https://github.com/tomato010316/guaji-releases/issues">问题反馈 Issues</a>
-      <a href="https://m.tb.cn/h.jIywCFP?tk=Bmzs6kGQyiA">闲鱼店铺</a>
-      <a href="https://fudaiguaji.com">官网</a>
-    </div>
-  </section>
+  </header>
 </div>
+
+<main id="top">
+  <section class="hero">
+    <div class="orb a"></div><div class="orb b"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">0.7.108 通用版 · GitHub 镜像页</span>
+        <h1>手机插上电，<br><span class="grad">福袋它自己去抢</span></h1>
+        <p class="lead">安卓全自动找福袋、自动参与、到点回房开奖。支持抖音原版、抖音极速版和快手；首页先选平台、再选跑法、点开始挂机。一个通用包兼容华为 / 鸿蒙与新老机型。</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk"><svg class="ic"><use href="#i-download"/></svg>下载通用版 · 50.9 MB</a>
+          <a class="btn ghost" href="https://fudaiguaji.com/#download">去官网下载（国内更快）</a>
+        </div>
+        <div class="hero-note">
+          <span><svg class="check"><use href="#i-check"/></svg>注册自动送 3 天全功能</span>
+          <span><svg class="check"><use href="#i-check"/></svg>免 root</span>
+          <span><svg class="check"><use href="#i-check"/></svg>安卓 9.0+</span>
+        </div>
+        <div class="hero-facts">
+          <div class="fact"><b>3 个平台</b><span>抖音 / 极速版 / 快手</span></div>
+          <div class="fact"><b>50.9 MB</b><span>单个通用包</span></div>
+          <div class="fact"><b>0 元</b><span>中奖自动领取</span></div>
+        </div>
+      </div>
+      <div class="hero-stage" aria-hidden="true">
+        <div class="stage-back"></div>
+        <div class="stamp"><span>福</span></div>
+        <div class="device"><img src="https://fudaiguaji.com/dl/shot-home.png?v=20261217" alt="福袋挂机 0.7.108 首页" width="1200" height="1814"></div>
+        <div class="float-card fc-timer">
+          <span class="fc-ico"><svg><use href="#i-clock"/></svg></span>
+          <div><b>到点自动回房开奖</b><span>下一个福袋倒计时 <em>02:48</em></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip-wrap">
+    <div class="wrap">
+      <div class="strip">
+        <div class="strip-item"><span class="strip-ico"><svg><use href="#i-search"/></svg></span><div><b>自动找房</b><span>关注页 / 直播页双入口</span></div></div>
+        <div class="strip-item"><span class="strip-ico"><svg><use href="#i-gift"/></svg></span><div><b>自动参与</b><span>关注 / 粉丝团 / 评论任务</span></div></div>
+        <div class="strip-item"><span class="strip-ico"><svg><use href="#i-clock"/></svg></span><div><b>自动开奖</b><span>倒计时到了自己回房</span></div></div>
+        <div class="strip-item"><span class="strip-ico"><svg><use href="#i-shield"/></svg></span><div><b>卡住自愈</b><span>误入团购 / 侧边栏自己退回</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section white" id="highlights">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="eyebrow">最新版本 0.7.108</span><h2>这次更新了什么</h2></div>
+        <p>一个通用包收拢所有机型；把开奖识别、低内存存活和自动诊断都补上了。</p>
+      </div>
+      <div class="bento">
+        <article class="b-card dark span-7">
+          <div class="b-top"><span class="b-ico"><svg><use href="#i-box"/></svg></span><span class="b-kicker">Universal build</span></div>
+          <h3>一个通用包，兼容华为 / 鸿蒙 / 新老机型</h3>
+          <p>0.7.108 起停止拆分旧版和新版安装包：单个 APK 内含 arm64-v8a + armeabi-v7a + x86/x86_64，Android 9.0 以上都能装，华为 Mate 30 / P30（EMUI 10 / 鸿蒙 2~4）也不用再找专用包。</p>
+          <div class="chips"><span>50.9 MB</span><span>Android 9.0+</span><span>EMUI 10 / 鸿蒙 2~4</span><span>新老手机 / 模拟器</span></div>
+        </article>
+        <article class="b-card span-5">
+          <div class="b-top"><span class="b-ico"><svg><use href="#i-layers"/></svg></span><span class="b-kicker">本次亮点</span></div>
+          <h3>更稳的回房与开奖</h3>
+          <ul class="update-list">
+            <li><svg><use href="#i-check"/></svg><span>新增开奖结果面板识别，LOSE / COUPON 自动关闭</span></li>
+            <li><svg><use href="#i-check"/></svg><span>低内存下保留待回房记录，减少错过开奖</span></li>
+            <li><svg><use href="#i-check"/></svg><span>关注页昵称定位边界修复，回房更可靠</span></li>
+            <li><svg><use href="#i-check"/></svg><span>异常自动记录现场，App 内一键上传诊断包</span></li>
+          </ul>
+        </article>
+        <article class="b-card span-4">
+          <div class="b-top"><span class="b-ico"><svg><use href="#i-grid"/></svg></span><span class="b-kicker">三层跑法</span></div>
+          <h3>先选平台 → 再选跑法 → 开始</h3>
+          <p>单间 / 多间、随机 / 指定直播间、关注页 / 直播页入口、人数上限和奖品筛选都收进「跑法编辑页」，长按胶囊就能改。</p>
+        </article>
+        <article class="b-card span-4">
+          <div class="b-top"><span class="b-ico"><svg><use href="#i-target"/></svg></span><span class="b-kicker">奖品筛选</span></div>
+          <h3>只抢想要的奖品</h3>
+          <p>白名单 / 黑名单按福袋奖品文案筛选；最多 3 个直播间同时挂，自动按回房节奏调度。</p>
+          <div class="chips"><span>手机</span><span>抖币</span><span>渔具</span><span>最多 3 间</span></div>
+        </article>
+        <article class="b-card span-4">
+          <div class="b-top"><span class="b-ico"><svg><use href="#i-shield"/></svg></span><span class="b-kicker">自愈 + 诊断</span></div>
+          <h3>跑偏自己退回，卡住自动留现场</h3>
+          <p>误入团购、侧边栏、小程序自动回直播间；异常日志和截图自动记录，反馈时不用手打描述。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="shots">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="eyebrow">实机界面</span><h2>界面不玩花的，打开就会用</h2></div>
+        <p>首页三步：选平台 → 选跑法 → 点开始挂机；长按跑法胶囊进编辑页。</p>
+      </div>
+      <div class="showcase">
+        <div class="stage-card">
+          <span class="stage-tag"><i></i>0.7.108 实机界面</span>
+          <div class="stage-inner">
+            <figure class="shot-pane active" data-shot="home"><img src="https://fudaiguaji.com/dl/shot-home.png?v=20261217" alt="首页：平台 → 跑法 → 开始挂机" width="1200" height="1814"></figure>
+            <figure class="shot-pane" data-shot="features"><img src="https://fudaiguaji.com/dl/shot-features.png?v=20261217" alt="跑法编辑页" width="1200" height="1814"></figure>
+            <figure class="shot-pane" data-shot="plans"><img src="https://fudaiguaji.com/dl/shot-plans.png?v=20261217" alt="会员中心" width="1168" height="690"></figure>
+          </div>
+        </div>
+        <div class="shot-tabs">
+          <button class="shot-tab active" type="button" data-shot="home"><span class="st-n">01</span><div><b>首页</b><span>先选平台 → 再选跑法 → 点开始挂机，今日战绩实时更新。</span></div></button>
+          <button class="shot-tab" type="button" data-shot="features"><span class="st-n">02</span><div><b>跑法编辑页</b><span>单间 / 多间、指定直播间、找房入口、并发与奖品筛选。</span></div></button>
+          <button class="shot-tab" type="button" data-shot="plans"><span class="st-n">03</span><div><b>会员中心</b><span>3 天试用自动到账，月卡 / 季卡 / 年卡，订单号直接激活。</span></div></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section white">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="eyebrow">四步上手</span><h2>装好到跑起来，大概三分钟</h2></div>
+        <p>之后每天就是：插上电、选平台和跑法、点开始。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="sn">STEP 01</span><h3>下载安装</h3><p>点页面下载按钮，允许「未知来源 / 风险应用」，点「仍要安装」。</p></div>
+        <div class="step"><span class="sn">STEP 02</span><h3>开两个权限</h3><p>按 App 引导开「无障碍服务」和「忽略电池优化」。</p></div>
+        <div class="step"><span class="sn">STEP 03</span><h3>3 天试用自动到账</h3><p>首次打开自动注册并开通，会员页显示「试用中」，不用领取。</p></div>
+        <div class="step"><span class="sn">STEP 04</span><h3>选平台和跑法，点开始</h3><p>插充电器 + 连 WiFi，选好平台和跑法，点「开始挂机」。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="community">
+    <div class="wrap">
+      <div class="community-card">
+        <div>
+          <span class="eyebrow">用户交流群</span>
+          <h2>用的人都在群里，<br>卡住了一句话就有人回</h2>
+          <p class="cm-lead">官网只能讲功能。具体到「我这台手机跑不动」「这一版稳不稳」「哪个直播间福袋多」，群里问最快。</p>
+          <ul class="cm-list">
+            <li><span class="cm-ico"><svg><use href="#i-box"/></svg></span><div><b>免费时长兑换码</b><span>群里不定期发，先到先得</span></div></li>
+            <li><span class="cm-ico"><svg><use href="#i-download"/></svg></span><div><b>新版优先体验</b><span>新功能先发群里跑几天，稳了再上官网</span></div></li>
+            <li><span class="cm-ico"><svg><use href="#i-chat"/></svg></span><div><b>跑不起来直接问</b><span>截图或诊断包丢群里，不用等客服排期</span></div></li>
+          </ul>
+          <div class="cm-actions">
+            <a class="btn" href="https://fudaiguaji.com/#community" target="_blank" rel="noopener">打开官网看最新群码</a>
+            <button class="btn ghost" id="copyWx" type="button">复制微信号</button>
+          </div>
+        </div>
+        <div class="cm-card">
+          <span class="cm-badge"><i></i>福袋挂机 · 用户交流群</span>
+          <div class="cm-qr"><a href="https://fudaiguaji.com/#community" target="_blank" rel="noopener"><img src="https://fudaiguaji.com/community/qr.png?ui=3" alt="福袋挂机 · 用户交流群二维码" width="964" height="1400"></a></div>
+          <div class="cm-cap">微信扫码进群 · 群码 7 天更新一次</div>
+          <button class="cm-copy-btn" id="copyWx2" type="button">复制微信号 IDONTKOWE</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section white" id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="eyebrow">价格</span><h2>先白嫖 3 天，用顺手了再买</h2></div>
+        <p>注册就送 3 天全功能；套餐在 App 内看实时价格，购买走闲鱼拿订单号激活。</p>
+      </div>
+      <div class="price-grid">
+        <article class="plan">
+          <span class="tag">注册即送</span><h3>3 天免费试用</h3><div class="sub">注册自动开通，全功能 3 天</div><div class="money">¥0</div><div class="per">新用户专享</div>
+          <ul><li><svg><use href="#i-check"/></svg><span>无限时长挂机</span></li><li><svg><use href="#i-check"/></svg><span>最多 3 个直播间同时抢</span></li><li><svg><use href="#i-check"/></svg><span>中奖自动领取</span></li><li><svg><use href="#i-check"/></svg><span>优先体验新版本</span></li></ul>
+          <a class="btn" href="#download">下载后自动开通</a>
+        </article>
+        <article class="plan">
+          <h3>月卡</h3><div class="sub">按月订阅，随时可停</div><div class="money">¥9.9</div><div class="per"></div>
+          <ul><li><svg><use href="#i-check"/></svg><span>无限时长挂机</span></li><li><svg><use href="#i-check"/></svg><span>最多 3 个直播间同时抢</span></li><li><svg><use href="#i-check"/></svg><span>中奖自动领取</span></li><li><svg><use href="#i-check"/></svg><span>优先体验新版本</span></li></ul>
+          <a class="btn ghost" href="https://m.tb.cn/h.jIywCFP?tk=Bmzs6kGQyiA" target="_blank" rel="noopener">去闲鱼下单</a>
+        </article>
+        <article class="plan">
+          <span class="tag">省 16%</span><h3>季卡</h3><div class="sub"></div><div class="money">¥25</div><div class="per">折合 ¥8.3 / 月</div>
+          <ul><li><svg><use href="#i-check"/></svg><span>无限时长挂机</span></li><li><svg><use href="#i-check"/></svg><span>最多 3 个直播间同时抢</span></li><li><svg><use href="#i-check"/></svg><span>中奖自动领取</span></li><li><svg><use href="#i-check"/></svg><span>优先体验新版本</span></li></ul>
+          <a class="btn ghost" href="https://m.tb.cn/h.jIywCFP?tk=Bmzs6kGQyiA" target="_blank" rel="noopener">去闲鱼下单</a>
+        </article>
+        <article class="plan hot">
+          <span class="tag">最划算</span><h3>年卡</h3><div class="sub"></div><div class="money">¥78</div><div class="per">折合 ¥6.5 / 月</div>
+          <ul><li><svg><use href="#i-check"/></svg><span>无限时长挂机</span></li><li><svg><use href="#i-check"/></svg><span>最多 3 个直播间同时抢</span></li><li><svg><use href="#i-check"/></svg><span>中奖自动领取</span></li><li><svg><use href="#i-check"/></svg><span>优先体验新版本</span></li></ul>
+          <a class="btn" href="https://m.tb.cn/h.jIywCFP?tk=Bmzs6kGQyiA" target="_blank" rel="noopener">去闲鱼下单</a>
+        </article>
+      </div>
+      <p class="price-note">App 内不做在线支付：闲鱼拍下 → 拿订单号 → 回 App「会员」页激活。</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap" style="max-width:860px">
+      <div class="sec-head">
+        <div><span class="eyebrow">常见问题</span><h2>买之前一般都会问这些</h2></div>
+      </div>
+      <details open><summary>需要 root 吗？华为 / 鸿蒙能装吗？</summary><div class="ans">不需要 root。普通安卓手机开系统自带的「无障碍服务」就能用。安卓 9.0 以上都能装，华为 Mate 30 / P30（EMUI 10 / 鸿蒙 2~4）、新老手机和模拟器统一装同一个通用包；苹果用不了。</div></details>
+      <details><summary>新版首页三层跑法怎么用？</summary><div class="ans">首页先选平台（抖音原版 / 极速版 / 快手）→ 再选跑法 → 点「开始挂机」。长按跑法胶囊进入「跑法编辑页」，可改单间 / 多间、随机 / 指定直播间、关注页 / 直播页入口、同时盯几场（最多 3 场）、参与范围、人数上限和奖品筛选。</div></details>
+      <details><summary>会不会影响账号？</summary><div class="ans">它只是替你在屏幕上点本来就在那儿的按钮，不登录账号、不改平台数据。但任何自动化工具都不是零风险，建议选养号类跑法、别拿主号长时间猛挂，有异常就停几天。</div></details>
+      <details><summary>免费和会员有什么区别？</summary><div class="ans">免费版每天 60 分钟、单场挂机；会员不限时长，支持最多 3 个直播间同时挂，还能优先用新功能。会员期内不再另送每天 60 分钟，免费额度用完等次日刷新或开通会员。</div></details>
+      <details><summary>怎么开通会员？换手机会丢吗？</summary><div class="ans">App 内不做在线支付，统一走闲鱼：拍下 → 拿订单号 → App「会员」页点「已有闲鱼订单号？点这里激活会员」。会员绑定首次激活的设备；换机时带原订单号和旧设备信息联系店铺核实，把剩余天数补到新设备。</div></details>
+      <details><summary>安装提示「风险应用 / 未知来源」怎么办？</summary><div class="ans">所有不在应用商店上架的安装包都会这样提示，点「仍要安装 / 继续安装」即可。</div></details>
+    </div>
+  </section>
+
+  <section class="section" id="download">
+    <div class="wrap">
+      <div class="cta-box">
+        <div class="cta-copy">
+          <span class="eyebrow light">GitHub 镜像下载</span>
+          <h2>先白嫖 3 天，<br>再决定买不买</h2>
+          <p>下载安装，开个权限，3 天试用已经自动到账。跑一晚上看看能中几个，不合适卸载就行。</p>
+        </div>
+        <div class="dl-panel">
+          <div class="dl-head"><span class="dl-file">APK</span><div><b>福袋挂机 · 0.7.108 通用版</b><span>50.9 MB · Android 9.0+ · v0.7.108</span></div></div>
+          <a class="btn" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk"><svg class="ic"><use href="#i-download"/></svg>从 GitHub 下载通用包</a>
+          <div class="dl-alt">国内访问慢？<a href="https://fudaiguaji.com/#download">去官网下载</a> · <a href="https://github.com/tomato010316/guaji-releases/releases/tag/v0.7.108" target="_blank" rel="noopener">查看 Release 说明</a></div>
+          <p class="dl-tip">同一个安装包，华为 / 鸿蒙 / 新老手机 / 模拟器都能装。</p>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap">本工具为提升参与效率的辅助软件，不提供收益承诺，也不保证中奖；请遵守平台规则合理使用，账号风险由使用者自行承担。© 2026 福袋挂机</div></footer>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <a class="logo" href="#top" style="font-size:15px"><span class="logo-mark" style="width:28px;height:28px;border-radius:9px"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="14" rx="3" fill="#fff"/><circle cx="12" cy="11.5" r="3.4" fill="#ff6b4a"/><path d="M10.4 11.5h3.2M12 9.9v3.2" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/></svg></span>福袋挂机</a>
+      <div class="foot-links">
+        <a href="https://fudaiguaji.com" target="_blank" rel="noopener">官网</a>
+        <a href="https://github.com/tomato010316/guaji-releases" target="_blank" rel="noopener">仓库</a>
+        <a href="https://github.com/tomato010316/guaji-releases/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="https://github.com/tomato010316/guaji-releases/issues" target="_blank" rel="noopener">问题反馈</a>
+        <a href="https://m.tb.cn/h.jIywCFP?tk=Bmzs6kGQyiA" target="_blank" rel="noopener">闲鱼店铺</a>
+      </div>
+    </div>
+    <p class="foot-note">本工具为提升参与效率的辅助软件，不提供任何形式的收益承诺，也不保证中奖。请遵守平台规则，合理使用。因使用本工具产生的账号风险由使用者自行承担。</p>
+    <p class="foot-note" style="margin-top:8px">© 2026 福袋挂机 · 本页为 GitHub 镜像，最新信息以官网为准</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var tabs = document.querySelectorAll('.shot-tab');
+  var panes = document.querySelectorAll('.shot-pane');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      var key = tab.getAttribute('data-shot');
+      tabs.forEach(function(t){ t.classList.toggle('active', t === tab); });
+      panes.forEach(function(p){ p.classList.toggle('active', p.getAttribute('data-shot') === key); });
+    });
+  });
+  function copyWx(btn){
+    var text = 'IDONTKOWE', old = btn.textContent;
+    function done(){ btn.textContent = '已复制：' + text; setTimeout(function(){ btn.textContent = old; }, 1600); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){}
+      document.body.removeChild(ta);
+    }
+  }
+  ['copyWx','copyWx2'].forEach(function(id){
+    var b = document.getElementById(id);
+    if (b) b.addEventListener('click', function(){ copyWx(b); });
+  });
+})();
+</script>
 </body>
 </html>
