@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>福袋挂机 · 抖音 / 极速版 / 快手自动抢福袋 · 用户交流群</title>
-<meta name="description" content="新版 0.7.113：修复 vivo / iQOO 无障碍开关一点开就弹回（受限设置），微信直播挂件式福袋不再漏检；支持抖音原版 / 极速版 / 快手 / 微信直播。安卓 9.0+，免 root，下载即用。">
+<meta name="description" content="新版 0.7.114：抖音极速版已参与房不再原地打转；开奖结果主动点明确入口不乱点；4GB 平板清理后台+调低回收阈值更稳；快手平板直播间适配。支持抖音原版 / 极速版 / 快手 / 微信直播。安卓 9.0+，免 root，下载即用。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧧</text></svg>">
 <style>
 :root{--ink:#0d1024;--body:#4b5169;--muted:#8a90a8;--brand:#5b4bff;--line:#e9eaf3;--soft:#f7f7fc}
@@ -56,13 +56,13 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页 · 0.7.113</span></div></header>
+<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页 · 0.7.114</span></div></header>
 <main>
 <div class="wrap">
   <section class="hero">
-    <span class="badge">新版 0.7.113 · 支持抖音原版 / 极速版 / 快手 / 微信直播</span>
+    <span class="badge">新版 0.7.114 · 支持抖音原版 / 极速版 / 快手 / 微信直播</span>
     <h1>手机插上电<br>福袋它自己去抢</h1>
-<p class="lead">首页先选平台（抖音原版 / 抖音极速版 / 快手 / 微信直播），再选一套跑法，点「开始挂机」就自动扫房找福袋、参与、记倒计时、到点回房开奖。0.7.113 重点修复 vivo / iQOO（OriginOS 5 / 安卓 15+）「无障碍开关一点开就弹回」：系统会对覆盖更新后的 App 重新套用「受限制的设置」，新版首页 / 引导页直接给出「解除受限制的设置」卡片与步骤；同时修复微信直播顶部挂件式福袋漏检。0.7.112 的微信直播平台、下载提速与 0.7.111 的全部修正全部保留。安卓 9.0 以上，华为 Mate 30 / P30（EMUI 10 / 鸿蒙 2~4）和新老安卓手机都能装。</p>
+<p class="lead">首页先选平台（抖音原版 / 抖音极速版 / 快手 / 微信直播），再选一套跑法，点「开始挂机」就自动扫房找福袋、参与、记倒计时、到点回房开奖。0.7.114 重点优化抖音极速版与平板稳定性：已参与的房间不再反复把旁边图标/弹幕当入口；开奖后主动点明确的「已开奖 / 查看结果」入口而不乱点新福袋或红包挂件；4GB 平板启动/重启清理其他直播 App 后台进程并调整内存回收线，减少冷启空窗；快手平板直播间不再被误判退房、也不再把免费人气票当福袋。0.7.113 与更早版本的全部修正全部保留。安卓 9.0 以上，华为 Mate 30 / P30（EMUI 10 / 鸿蒙 2~4）和新老安卓手机都能装。</p>
     <div class="actions">
       <a class="btn" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk">下载安卓版通用包（28.9 MB）</a>
       <a class="btn g" href="https://fudaiguaji.com">打开官网 fudaiguaji.com</a>
@@ -80,7 +80,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
           <li><b>最后点开始</b>：选好平台和跑法后点底部「开始挂机」；运行中用半透明悬浮球暂停/继续、切跑法、看今日战绩。</li>
         </ol>
       </div>
-      <div class="shot"><img src="assets/shot-home.png" alt="0.7.113 首页：平台 → 跑法 → 开始挂机" width="1200" height="2000" loading="lazy"></div>
+      <div class="shot"><img src="assets/shot-home.png" alt="0.7.114 首页：平台 → 跑法 → 开始挂机" width="1200" height="2000" loading="lazy"></div>
     </div>
     <div class="cards" style="grid-template-columns:repeat(2,1fr);margin-top:20px">
       <div class="card"><h3>跑哪些直播间</h3><p><b>单间 · 随机</b>：只在一间里换房找；<b>单间 · 指定</b>：只守贴链接的那一间；<b>多间 · 随机</b>：轮换扫房并同时盯多场（凑并行首选）；<b>多间 · 指定</b>：固定守几个直播间，贴分享链接即可，名字自动识别。</p></div>
@@ -93,14 +93,14 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
   </section>
 
   <section class="sec">
-<h2>0.7.113 更新亮点</h2>
+<h2>0.7.114 更新亮点</h2>
     <div class="cards">
-<div class="card"><h3>修复 vivo / iQOO「无障碍开关一点开就弹回」</h3><p>vivo / iQOO 的 OriginOS 5（安卓 15+）会对非应用商店安装、尤其是覆盖更新后的 App 重新套用「受限制的设置」，把无障碍开关自动顶回去——所以以前能用的机器更新几个版本后也会中招。新版首页 / 引导页直接显示卡片：点一下进应用详情页 → 右上角「⋮」→「解除受限制的设置」（部分系统叫「允许受限制的设置」），解除后再开开关即可；每次更新后如又被限制，再做一次。</p></div>
-<div class="card"><h3>微信直播「顶部挂件式福袋」不再漏检</h3><p>福袋礼盒挂在左上角「嘉宾榜单 / 关注」旁边时，以前整场都找不到福袋；现在会识别这枚挂件礼盒，并优先于会误中「嘉宾榜」的旧扫描路径。</p></div>
-<div class="card"><h3>更新后自动记录无障碍状态</h3><p>每次覆盖安装后诊断包会记一条 <code>PKG_REPLACED</code>（更新时无障碍是否还开着、还能不能自动恢复），方便确认是不是系统把开关关了。</p></div>
-<div class="card"><h3>旧崩溃不再反复触发自动诊断</h3><p>以前旧版本残留的崩溃文件会让每次启动都重复上传一份同样的旧崩溃自动诊断；现在只有当前版本发生的崩溃才触发自动诊断，旧崩溃仍照常补传。</p></div>
-<div class="card"><h3>下载更快 · 0.7.112 特性保留</h3><p>官网默认下载 22.4 MB 的 arm64 轻量包（比通用包小一半多），通用包去掉 x86 后也更小；网站图片换成 WebP。0.7.112 的微信直播平台、平板关注页修复、极速版进不去关注页、充电中不暂停、黑屏自愈等全部保留。</p></div>
-<div class="card"><h3>引导文案按 OriginOS 5 更新</h3><p>vivo / iQOO 的解除受限菜单名、入口位置和保活步骤（含更新后重新限制的说明）都已更新；诊断包也会记录无障碍引导避让与系统启用列表。</p></div>
+<div class="card"><h3>抖音极速版：已参与房不再原地打转</h3><p>参与后左上角福袋胶囊会缩小上移，旧逻辑回到已参与的房间容易把旁边图标/弹幕当入口白等或误跳过。新版发现本会话已参与、正在等开奖的房间会直接换房找新福袋，到点由排程回房开奖。</p></div>
+<div class="card"><h3>开奖结果更稳、不乱点</h3><p>到点几秒仍读不到结果时，主动点明确的「已开奖 / 查看结果 / 查看开奖 / 中奖名单」入口尝试调出结果面板；不再用泛化的「福袋」字样盲点（避免点到下一轮新福袋或右侧「待领取」红包挂件），没确认面板打开时也不再乱点空白。</p></div>
+<div class="card"><h3>4GB 平板挂机更稳</h3><p>启动/重启时清理其他直播平台的后台进程（保留微信），腾出数百 MB 内存；同时调低系统内存 trim 的回收阈值，清后台后 800MB 左右的正常水位不再被误冷启，少一次 18 秒空窗，也不打断正在进房/回房。</p></div>
+<div class="card"><h3>快手平板/新版直播间适配</h3><p>平板版直播 Activity 不再被误判为「不在直播间」而退出；右上角同时有「填简历 / 抽大奖 / +30 免费人气票倒计时」等挂件时，按容器与位置认出真正的「好运来」福袋；搜索兜底启用后换房直接回搜索列表。</p></div>
+<div class="card"><h3>扫房更省时间、回房名字更准</h3><p>弹幕/进场提示里的「福袋」不再当成入口，无障碍树正常但 2 秒内没有面板专属字样时提前放弃本次点击；主播名只认顶部区域、拒绝带标点的弹幕并限制长度，避免存成主播名后回房找不到。</p></div>
+<div class="card"><h3>0.7.113 特性保留</h3><p>vivo / iQOO「解除受限制的设置」引导、微信直播顶部挂件式福袋、更新后无障碍状态记录、旧崩溃去重，以及 0.7.112 的 arm64 轻量包与微信直播平台等全部保留。</p></div>
     </div>
   </section>
 
