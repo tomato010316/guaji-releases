@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>福袋挂机 · 抖音 / 极速版 / 快手自动抢福袋 · 用户交流群</title>
-<meta name="description" content="新版 0.7.116：全用户活动公告免费领 7 天会员，打开 App 自动弹出，点立即领取自动到账；带礼物光环与烟花特效，今日不再提醒，设置里可随时重新打开；后台支持自行配置活动文案与开启新一轮。支持抖音原版 / 极速版 / 快手 / 微信直播。安卓 9.0+，免 root，下载即用。">
+<meta name="description" content="新版 0.7.117：修复华为福袋面板误判、iQOO/vivo 无障碍开关回弹、更新与活动公告弹窗慢、手机后台换群二维码选图，以及抖音关注页按主播名回房漏找；继续保留免费领 7 天会员活动公告、快手看直播等待型福袋与极速版开奖结果识别。支持抖音原版 / 极速版 / 快手 / 微信直播。安卓 9.0+，免 root，下载即用。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧧</text></svg>">
 <style>
 :root{--ink:#0d1024;--body:#4b5169;--muted:#8a90a8;--brand:#5b4bff;--line:#e9eaf3;--soft:#f7f7fc}
@@ -56,13 +56,13 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页 · 0.7.116</span></div></header>
+<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页 · 0.7.117</span></div></header>
 <main>
 <div class="wrap">
   <section class="hero">
-    <span class="badge">新版 0.7.116 · 支持抖音原版 / 极速版 / 快手 / 微信直播</span>
+    <span class="badge">新版 0.7.117 · 支持抖音原版 / 极速版 / 快手 / 微信直播</span>
     <h1>手机插上电<br>福袋它自己去抢</h1>
-<p class="lead">首页先选平台（抖音原版 / 抖音极速版 / 快手 / 微信直播），再选一套跑法，点「开始挂机」就自动扫房找福袋、参与、记倒计时、到点回房开奖。0.7.116 上线全用户活动公告：打开 App 自动弹出「免费领 7 天会员」卡片，礼物光环加烟花特效，点「立即领取」直接到账；关掉后也能从「设置 → 活动公告」重新打开，后台可自行改文案、天数、开关或开启新一轮。0.7.115 与更早版本的全部修正全部保留。安卓 9.0 以上，华为 Mate 30 / P30（EMUI 10 / 鸿蒙 2~4）和新老安卓手机都能装。</p>
+<p class="lead">首页先选平台（抖音原版 / 抖音极速版 / 快手 / 微信直播），再选一套跑法，点「开始挂机」就自动扫房找福袋、参与、记倒计时、到点回房开奖。0.7.117 重点修稳定性：华为福袋面板不再误判、iQOO / vivo 无障碍开关不再弹回、更新和活动公告打开更快、后台换群二维码手机可直接从相册选图，抖音关注页按主播名回房更准更稳。0.7.116 与更早版本的活动公告、快手等待型福袋等全部保留。安卓 9.0 以上，华为 Mate 30 / P30（EMUI 10 / 鸿蒙 2~4）和新老安卓手机都能装。</p>
     <div class="actions">
       <a class="btn" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk">下载安卓版通用包（29.0 MB）</a>
       <a class="btn g" href="https://fudaiguaji.com">打开官网 fudaiguaji.com</a>
@@ -80,7 +80,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
           <li><b>最后点开始</b>：选好平台和跑法后点底部「开始挂机」；运行中用半透明悬浮球暂停/继续、切跑法、看今日战绩。</li>
         </ol>
       </div>
-      <div class="shot"><img src="assets/shot-home.png" alt="0.7.116 首页：平台 → 跑法 → 开始挂机" width="1200" height="2000" loading="lazy"></div>
+      <div class="shot"><img src="assets/shot-home.png" alt="0.7.117 首页：平台 → 跑法 → 开始挂机" width="1200" height="2000" loading="lazy"></div>
     </div>
     <div class="cards" style="grid-template-columns:repeat(2,1fr);margin-top:20px">
       <div class="card"><h3>跑哪些直播间</h3><p><b>单间 · 随机</b>：只在一间里换房找；<b>单间 · 指定</b>：只守贴链接的那一间；<b>多间 · 随机</b>：轮换扫房并同时盯多场（凑并行首选）；<b>多间 · 指定</b>：固定守几个直播间，贴分享链接即可，名字自动识别。</p></div>
@@ -93,12 +93,14 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
   </section>
 
   <section class="sec">
-<h2>0.7.116 更新亮点</h2>
+<h2>0.7.117 更新亮点</h2>
     <div class="cards">
-<div class="card"><h3>全用户活动公告 · 免费领 7 天会员</h3><p>打开 App 自动弹出活动卡片，礼物呼吸光环配烟花特效；点「立即领取」服务端直接给当前账号叠加 7 天全功能会员，可与已有会员时长叠加，每个账号每轮限领一次。</p></div>
-<div class="card"><h3>关闭与找回都顺手</h3><p>右上角「X」或「稍后再说」关闭本次，左下角「今日不再提醒」当天不再自动弹；误关后可从「设置 → 活动公告」随时重新打开，已领取会显示「已领取到账 ✓」。</p></div>
-<div class="card"><h3>后台活动模块</h3><p>管理台新增「活动公告」页，可自行改开关、角标、标题、副标题、正文、按钮文字、赠送天数与到期时间；支持「开启新一轮并发布」，并实时看领取人数、累计送出天数与最近领取记录。</p></div>
-<div class="card"><h3>0.7.115 特性保留</h3><p>快手看直播等待型福袋、掉房/重启按主播名回房、平板找房优化、问题反馈后台智能折叠归档，以及抖音极速版、微信直播、vivo / iQOO 无障碍引导等全部保留。</p></div>
+<div class="card"><h3>华为福袋面板不再误判</h3><p>修正大礼盒图标漏检与粉底海报误判，已打开面板不会重复点关；长倒计时福袋默认可参与时长放宽到 15 分钟。</p></div>
+<div class="card"><h3>iQOO / vivo 无障碍不再回弹</h3><p>移除会先摘除再重挂服务的破坏性逻辑，改为只读探测；受限机型首次会引导到系统「解除受限制的设置」。</p></div>
+<div class="card"><h3>公告与更新弹窗秒开</h3><p>活动公告和更新检查增加本地缓存与快速超时，启动或从设置打开时优先立即展示，后台再校验最新状态；手动检查更新立即有提示。</p></div>
+<div class="card"><h3>后台换群二维码手机好操作</h3><p>手机后台换群二维码改用原生文件选择控件，整个虚线框都能点开相册挑图；加群二维码和设置页缓存提速。</p></div>
+<div class="card"><h3>抖音参与与按名回房更稳</h3><p>免费购福袋面板用 OCR 兜底确认、参与提示容错 OCR 错字、入口完整主播名兜底；关注页回房前复位到最左端、慢加载多等一会并最多扫 9 页。</p></div>
+<div class="card"><h3>0.7.116 特性保留</h3><p>全用户活动公告（免费领 7 天会员）、快手看直播等待型福袋、掉房/重启按主播名回房、极速版开奖 OCR、问题反馈后台智能折叠归档等全部保留。</p></div>
     </div>
   </section>
 
