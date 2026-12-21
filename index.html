@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>福袋挂机 · 抖音 / 极速版 / 快手自动抢福袋 · 用户交流群</title>
-<meta name="description" content="新版 0.7.119：解决华为 8GB 机型被过早判定内存偏紧、频繁回收抖音的问题，内存阈值按整机内存分档并让大内存机型空窗回收等待连续低水位；4GB 平板保留原有保护线。继续保留华为淡紫福袋识别、快手回房恢复、iQOO/vivo 无障碍不回弹、公告与更新秒开、免费领 7 天会员活动公告、快手等待型福袋与极速版开奖结果识别。支持抖音原版 / 极速版 / 快手 / 微信直播。安卓 9.0+，免 root，下载即用。">
+<meta name="description" content="新版 0.7.120：修复华为手机在直播间把自家悬浮状态条误当成福袋标签、反复打开贡献榜与商家信息的问题；新增贡献榜/商家信息半屏识别并自动返回直播间，不再把「直播预告 18:30」误判成福袋倒计时。更新弹窗现在逐版本显示真实更新内容。继续保留大内存自适应阈值、华为淡紫福袋识别、快手回房恢复、iQOO/vivo 无障碍不回弹、公告与更新秒开、免费领 7 天会员活动公告。支持抖音原版 / 极速版 / 快手 / 微信直播。安卓 9.0+，免 root，下载即用。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧧</text></svg>">
 <style>
 :root{--ink:#0d1024;--body:#4b5169;--muted:#8a90a8;--brand:#5b4bff;--line:#e9eaf3;--soft:#f7f7fc}
@@ -56,13 +56,13 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页 · 0.7.119</span></div></header>
+<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页 · 0.7.120</span></div></header>
 <main>
 <div class="wrap">
   <section class="hero">
-    <span class="badge">新版 0.7.119 · 支持抖音原版 / 极速版 / 快手 / 微信直播</span>
+    <span class="badge">新版 0.7.120 · 支持抖音原版 / 极速版 / 快手 / 微信直播</span>
     <h1>手机插上电<br>福袋它自己去抢</h1>
-<p class="lead">首页先选平台（抖音原版 / 抖音极速版 / 快手 / 微信直播），再选一套跑法，点「开始挂机」就自动扫房找福袋、参与、记倒计时、到点回房开奖。0.7.119 重点修内存保护：6GB+ 大内存机型改用自适应阈值，华为 Mate 30 实测 673MB 不再被误判内存偏紧，空窗回收需连续 15 秒低水位；4GB 平板保留原有 700/720/740MB 保护线。0.7.118 与更早版本的华为淡紫福袋识别、快手回房恢复、iQOO / vivo 无障碍不回弹、公告与更新秒开、全用户活动公告等全部保留。安卓 9.0 以上，华为 Mate 30 / P30（EMUI 10 / 鸿蒙 2~4）和新老安卓手机都能装。</p>
+<p class="lead">首页先选平台（抖音原版 / 抖音极速版 / 快手 / 微信直播），再选一套跑法，点「开始挂机」就自动扫房找福袋、参与、记倒计时、到点回房开奖。0.7.120 重点修华为反馈的误点：不再把自家悬浮状态条被裁出的「找福袋」当成标签去点，识别并自动关闭贡献榜、商家信息半屏，商家信息里的「直播预告 18:30」也不再被当成福袋倒计时拉黑真图标。0.7.120 的大内存自适应阈值、0.7.118 的华为淡紫福袋识别、快手回房恢复、iQOO / vivo 无障碍不回弹、公告与更新秒开、全用户活动公告等全部保留。安卓 9.0 以上，华为 Mate 30 / P30（EMUI 10 / 鸿蒙 2~4）和新老安卓手机都能装。</p>
     <div class="actions">
       <a class="btn" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk">下载安卓版通用包（29.0 MB）</a>
       <a class="btn g" href="https://fudaiguaji.com">打开官网 fudaiguaji.com</a>
@@ -80,7 +80,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
           <li><b>最后点开始</b>：选好平台和跑法后点底部「开始挂机」；运行中用半透明悬浮球暂停/继续、切跑法、看今日战绩。</li>
         </ol>
       </div>
-      <div class="shot"><img src="assets/shot-home.png" alt="0.7.119 首页：平台 → 跑法 → 开始挂机" width="1200" height="2000" loading="lazy"></div>
+      <div class="shot"><img src="assets/shot-home.png" alt="0.7.120 首页：平台 → 跑法 → 开始挂机" width="1200" height="2000" loading="lazy"></div>
     </div>
     <div class="cards" style="grid-template-columns:repeat(2,1fr);margin-top:20px">
       <div class="card"><h3>跑哪些直播间</h3><p><b>单间 · 随机</b>：只在一间里换房找；<b>单间 · 指定</b>：只守贴链接的那一间；<b>多间 · 随机</b>：轮换扫房并同时盯多场（凑并行首选）；<b>多间 · 指定</b>：固定守几个直播间，贴分享链接即可，名字自动识别。</p></div>
@@ -93,14 +93,14 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
   </section>
 
   <section class="sec">
-<h2>0.7.119 更新亮点</h2>
+<h2>0.7.120 更新亮点</h2>
     <div class="cards">
-<div class="card"><h3>华为 8GB 机型不再被过早回收</h3><p>按整机内存分档，6GB+ 机型空窗回收线 700→450MB、系统 trim 线 720/740→470/480MB；Mate 30 实测 673MB 不再触发回收。</p></div>
-<div class="card"><h3>大内存机型回收更克制</h3><p>空窗主动回收需连续 15 秒低于 450MB，冷却期紧急绕过线降到 420MB，避免瞬时波动反复冷启抖音。</p></div>
-<div class="card"><h3>4GB 平板保护线不变</h3><p>平板 TB128FU 实测 MemTotal≈3.67GB，继续使用原来的 700/720/740MB 阈值与持续判定，原有低内存保护力度保留。</p></div>
-<div class="card"><h3>状态文案更中性</h3><p>内存回收时统一显示「正在重启抖音释放内存」，不再显示容易让用户紧张的「内存偏紧」。</p></div>
-<div class="card"><h3>诊断分档可追溯</h3><p>APP_RESTART / APP_RECYCLE 事件新增 totalMb 与 tier，后续反馈包可直接确认命中的是 standard 还是 large 档位。</p></div>
-<div class="card"><h3>0.7.118 特性保留</h3><p>华为淡紫福袋图标识别、榜单半屏自动退出、快手回房恢复与搜索页识别、无障碍读取提速、悬浮球自动避让、服务端换群二维码加固全部保留。</p></div>
+<div class="card"><h3>不再把自家悬浮条当福袋标签</h3><p>悬浮球与状态胶囊的真实屏幕矩形同步给识别层，被裁成「找福袋」的自家文字直接过滤，不再点穿悬浮层打开贡献榜或商家信息。</p></div>
+<div class="card"><h3>贡献榜 / 商家信息半屏自动退出</h3><p>识别「贡献榜 + 综合值排序」「店铺授权号 / 直播预告 + 预约」等强特征，进房先按返回关掉残留半屏，且不拉黑下面的真福袋图标。</p></div>
+<div class="card"><h3>「直播预告 18:30」不再误判倒计时</h3><p>没有真实福袋面板证据时，超 15 分钟的时间按幽灵面板处理，不再跳过真福袋并把它拉黑 120 秒。</p></div>
+<div class="card"><h3>更新内容写清楚</h3><p>每个版本的更新弹窗都会显示具体改了什么，不再只写「修复已知问题」；发版流程强制检查更新说明并随 OTA 下发。</p></div>
+<div class="card"><h3>不误伤正常商家直播间</h3><p>商家信息半屏只认强特征组合，正常直播间底部的「加群 / 进店 / 粉丝团」不会被当成半屏而按返回退出。</p></div>
+<div class="card"><h3>0.7.119 与更早特性保留</h3><p>大内存自适应阈值、华为淡紫福袋识别、快手回房恢复、iQOO / vivo 无障碍不回弹、公告与更新秒开、悬浮球避让与全用户活动公告全部保留。</p></div>
     </div>
   </section>
 
