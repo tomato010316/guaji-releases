@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>福袋挂机 · 抖音 / 极速版 / 快手自动抢福袋 · 用户交流群</title>
-<meta name="description" content="新版 0.7.122：微信直播提速与回房加固；补齐抖音原版「观看直播 N 分钟」福袋任务；修复主播名含 emoji 搜不回原直播间、搜索页卡住退不出、抖音黑屏卡死不会自动重启；修复华为关注页进房迷路、评论后重开面板空转；大退或被系统清理后重开 App 自动拉回抖音续跑。支持抖音原版 / 极速版 / 快手 / 微信直播。安卓 9.0+，免 root，下载即用。">
+<meta name="description" content="新版 0.7.123：修复直播 tab 预览卡与下播页滑不动、低内存被清理后自动复活不丢单；回房搜索支持连字符 / emoji 主播名、2 字短名不误进同名房；评论任务发完不再误判失败；结算先落账再关面板防丢结果。支持抖音原版 / 极速版 / 快手 / 微信直播。安卓 9.0+，免 root，下载即用。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧧</text></svg>">
 <style>
 :root{--ink:#0d1024;--body:#4b5169;--muted:#8a90a8;--brand:#5b4bff;--line:#e9eaf3;--soft:#f7f7fc}
@@ -56,15 +56,15 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页 · 0.7.122</span></div></header>
+<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页 · 0.7.123</span></div></header>
 <main>
 <div class="wrap">
   <section class="hero">
-    <span class="badge">新版 0.7.122 · 支持抖音原版 / 极速版 / 快手 / 微信直播</span>
+    <span class="badge">新版 0.7.123 · 支持抖音原版 / 极速版 / 快手 / 微信直播</span>
     <h1>手机插上电<br>福袋它自己去抢</h1>
-<p class="lead">首页先选平台（抖音原版 / 抖音极速版 / 快手 / 微信直播），再选一套跑法，点「开始挂机」就自动扫房找福袋、参与、记倒计时、到点回房开奖。0.7.122 重点加固参与后回房开奖的完整生命周期：微信直播快速找房、结果页兜底、重启回房与倒计时双判据；补齐抖音原版「观看直播 N 分钟」福袋任务自动等待与补参与；修复主播名带 emoji 搜不回原直播间、搜索页退不出、抖音黑屏卡死自动重启、大退后不拉起抖音、华为关注页进房迷路与评论后重开面板空转；补齐下播结束页与预览卡进房、超级福袋宽扫。0.7.121 及更早的安全加固、华为误点过滤、快手回房恢复、无障碍不回弹等全部保留。安卓 9.0 以上，华为 Mate 30 / P30（EMUI 10 / 鸿蒙 2~4）和新老安卓手机都能装。</p>
+<p class="lead">首页先选平台（抖音原版 / 抖音极速版 / 快手 / 微信直播），再选一套跑法，点「开始挂机」就自动扫房找福袋、参与、记倒计时、到点回房开奖。0.7.123 集中修复直播 tab 预览卡与下播页滑不动、上下滑卡死自动逃生、低内存被清理后开奖闹钟自动复活并保住参与态；回房搜索支持连字符 / emoji 主播名、2 字短名不误进同名房、切直播 tab 慢加载多等一轮；评论任务发完自动收起键盘浮层并重试重开面板，结算先落账再关面板防丢结果。0.7.122 及更早的微信直播加固、观看直播任务、黑屏看门狗、华为误点过滤、快手回房与无障碍不回弹全部保留。安卓 9.0 以上，华为 Mate 30 / P30（EMUI 10 / 鸿蒙 2~4）和新老安卓手机都能装。</p>
     <div class="actions">
-      <a class="btn" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk">下载安卓版通用包（29.1 MB）</a>
+      <a class="btn" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk">下载安卓版通用包（29.2 MB）</a>
       <a class="btn g" href="https://fudaiguaji.com">打开官网 fudaiguaji.com</a>
     </div>
     <p style="font-size:13px;color:#8a90a8;margin-top:12px">安装时提示「未知来源 / 风险应用」属正常，点「仍要安装」。同一个通用包同时支持华为 / 鸿蒙、新老安卓手机和模拟器，不用分版本下载。</p>
@@ -80,7 +80,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
           <li><b>最后点开始</b>：选好平台和跑法后点底部「开始挂机」；运行中用半透明悬浮球暂停/继续、切跑法、看今日战绩。</li>
         </ol>
       </div>
-      <div class="shot"><img src="assets/shot-home.png" alt="0.7.122 首页：平台 → 跑法 → 开始挂机" width="1200" height="2000" loading="lazy"></div>
+      <div class="shot"><img src="assets/shot-home.png" alt="0.7.123 首页：平台 → 跑法 → 开始挂机" width="1200" height="2000" loading="lazy"></div>
     </div>
     <div class="cards" style="grid-template-columns:repeat(2,1fr);margin-top:20px">
       <div class="card"><h3>跑哪些直播间</h3><p><b>单间 · 随机</b>：只在一间里换房找；<b>单间 · 指定</b>：只守贴链接的那一间；<b>多间 · 随机</b>：轮换扫房并同时盯多场（凑并行首选）；<b>多间 · 指定</b>：固定守几个直播间，贴分享链接即可，名字自动识别。</p></div>
@@ -93,39 +93,14 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
   </section>
 
   <section class="sec">
-<h2>0.7.122 更新亮点</h2>
-    <div class="cards">
-<div class="card"><h3>微信直播提速与回房加固</h3><p>新增快速找房与结果页兜底，结算后不再原地卡住；App 重启后能继续回原直播间；倒计时采用双判据识别；PiP 小窗遮挡发现页时自动恢复。</p></div>
-<div class="card"><h3>「观看直播 N 分钟」任务福袋</h3><p>识别「开始观看 / 去观看 / 继续观看」任务，自动等待倒计时结束后补点「参与抽奖」；有更临近开奖的在途福袋时主动让路回房。</p></div>
-<div class="card"><h3>搜索回房更准更稳</h3><p>主播名按 Unicode 去掉 emoji 再匹配；搜索页顶部 tab 短轮询、无障碍直播卡优先，连续两轮空结果才失败；失败时安全退出搜索页，不再盲按返回。</p></div>
-<div class="card"><h3>黑屏卡死自动重启</h3><p>整屏连续 4 帧超过 2.5 秒无有效画面时，自动重启抖音恢复直播流，带 45 秒冷却，避免频繁重启。</p></div>
-<div class="card"><h3>大退 / 被清理后自动续跑</h3><p>手动重新打开 App 会自动解除礼貌暂停并重新拉起抖音继续挂机；无障碍服务掉线自愈，低内存被回收后自动恢复。</p></div>
-<div class="card"><h3>华为进房与面板重开修复</h3><p>华为关注页进房补齐 6 步导航和「关注 → 直播」兜底；评论后重开面板遇无障碍空转时改用图标坐标补点；已下播不再卡在关闭页面，预览卡可正常进房。</p></div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <h2>功能亮点</h2>
-    <div class="cards">
-      <div class="card"><h3>自动扫房 + 自动参与</h3><p>进房先看有没有福袋，没有就退出下一个；关注、粉丝团、评论任务按提示做完再参与。</p></div>
-      <div class="card"><h3>到点自动回房开奖</h3><p>记着每个福袋的倒计时，时间到了自动回房领奖；中奖自动领取，实物只领 0 元包邮。</p></div>
-      <div class="card"><h3>多房间同时挂</h3><p>跑法里可选自动或固定 2–6 场同时盯，会员解锁多间并发，试用期也能用。</p></div>
-      <div class="card"><h3>页面跑偏自己退回</h3><p>识别团购、侧边栏、小程序、会员/收银台等误入页面并自动返回直播间。</p></div>
-      <div class="card"><h3>奖品白/黑名单</h3><p>只抢想要的关键词，不相关的福袋直接跳过；人数上限、参与范围也能在跑法里设置。</p></div>
-      <div class="card"><h3>悬浮球与诊断包</h3><p>半透明悬浮球随时暂停/继续、切跑法、看战绩；遇到问题一键上传日志和截图。</p></div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="community">
-      <div>
-        <span class="ey">用户交流群</span>
-        <h2>用的人都在群里<br>卡住了一句话就有人回</h2>
-        <ul>
-          <li><b style="color:#fff">免费时长兑换码</b>：群里不定期发，先到先得</li>
-          <li><b style="color:#fff">新版优先体验</b>：新功能先发群，稳了再上官网</li>
-          <li><b style="color:#fff">跑不起来直接问</b>：截图或诊断包丢群里就行</li>
-        </ul>
+<h2>0.7.123 更新亮点</h2>
+<ul class="hi">
+<li><b>直播 tab / 下播页不再卡死</b>：识别半截「点击进入直播间」预览卡；上下滑被禁用时走顶部直播头像行 / 关注页逃生；误入拍摄页、商品页、店铺页自动退回。</li>
+<li><b>低内存被清理不丢在途福袋</b>：开奖闹钟脉冲自动复活进程；有在途单时不冷启抖音、优先切回原直播任务；低内存原地留守，4GB 平板阈值优化。</li>
+<li><b>回房搜索更准更快</b>：优先读无障碍真实主播名；连字符 / emoji 昵称保留原始关键词搜索；2 字短名只认精确匹配；切直播 tab 慢加载多等一轮。</li>
+<li><b>评论福袋不再误判失败</b>：发完评论后延长重开面板重试并自动收起键盘浮层，等到「已达成 / 参与福袋」再登记。</li>
+<li><b>结算先落账再关面板</b>：进程被系统清掉也不丢开奖结果；终态不重复统计通知；验房优先读主播名，悬浮气泡倒计时实时刷新。</li>
+</ul>
         <p style="margin-top:16px;font-size:13px;color:#8c93ad">群二维码由官网后台维护，7 天自动换一张；扫不进来说明群满了，加微信 <b style="color:#dfe2f2">IDONTKOWE</b>。</p>
       </div>
       <div class="qr">
