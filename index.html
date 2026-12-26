@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>福袋挂机 · 抖音 / 极速版 / 快手自动抢福袋 · 用户交流群</title>
-<meta name="description" content="新版 0.7.124：修复反复进出同一直播间、无障碍掉线不自动重挂、评论福袋误入商品评价页与面板重开失败；被系统清掉不丢待开奖单；OCR 空闲自动释放约 50MB、低内存更耐杀；进房换房提速。支持抖音原版 / 极速版 / 快手 / 微信直播。安卓 9.0+，免 root，下载即用。">
+<meta name="description" content="新版 0.7.125：新增纯养号跑法（不抽福袋，刷视频/看直播/逛商城）；点赞可自定义 1~500 下且每下随机换位置；首页与跑法编辑页压暗高亮新手引导；修复华为关注页一直提示没进到直播间、打开 App 被踢回抖音、同房多福袋点错与重校准失败等。支持抖音原版 / 极速版 / 快手 / 微信直播。安卓 9.0+，免 root，下载即用。">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧧</text></svg>">
 <style>
 :root{--ink:#0d1024;--body:#4b5169;--muted:#8a90a8;--brand:#5b4bff;--line:#e9eaf3;--soft:#f7f7fc}
@@ -20,7 +20,7 @@ h2{color:var(--ink);font-size:clamp(21px,3vw,27px);margin:0 0 10px}
 h3{color:var(--ink)}
 .hero{padding:42px 0 8px}
 .badge{display:inline-block;font-size:13px;font-weight:700;color:#4636e0;background:#eeecff;border-radius:999px;padding:5px 12px;margin-bottom:14px}
-.lead{max-width:620px}
+.lead{max-width:720px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--brand);color:#fff;font-weight:700;padding:13px 22px;border-radius:12px;box-shadow:0 8px 20px rgba(91,75,255,.25)}
 .btn.g{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none;font-weight:600}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
@@ -36,6 +36,9 @@ h3{color:var(--ink)}
 .card{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff}
 .card h3{margin:0 0 4px;font-size:15.5px}
 .card p{margin:4px 0 0;font-size:13.5px;color:var(--body)}
+.hi{margin:12px 0 0;padding-left:20px}
+.hi li{margin:10px 0}
+.hi b{color:var(--ink)}
 .community{margin:0 0 10px;border-radius:22px;background:#0b0d1a;color:#a9aec7;display:grid;grid-template-columns:1.1fr .9fr;gap:26px;padding:30px;align-items:start}
 .community h2{color:#fff;margin:14px 0 10px}
 .community .ey{display:inline-block;font-size:12.5px;font-weight:600;color:#c4b2ff;background:rgba(139,92,246,.18);border:1px solid rgba(139,92,246,.3);padding:5px 11px;border-radius:999px}
@@ -56,18 +59,18 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页 · 0.7.124</span></div></header>
+<header><div class="wrap nav"><span class="m">🧧</span>福袋挂机<span style="margin-left:auto;font-weight:500;font-size:13px;color:#8a90a8">GitHub 镜像页 · 0.7.125</span></div></header>
 <main>
 <div class="wrap">
   <section class="hero">
-    <span class="badge">新版 0.7.124 · 支持抖音原版 / 极速版 / 快手 / 微信直播</span>
+    <span class="badge">新版 0.7.125 · 支持抖音原版 / 极速版 / 快手 / 微信直播</span>
     <h1>手机插上电<br>福袋它自己去抢</h1>
-<p class="lead">首页先选平台（抖音原版 / 抖音极速版 / 快手 / 微信直播），再选一套跑法，点「开始挂机」就自动扫房找福袋、参与、记倒计时、到点回房开奖。0.7.124 是 0.7.123 之后 28 个修复合集：关注页 / 直播 tab 预览卡先退回信息流再回关注页，不再反复进出同一直播间；无障碍掉线自动重挂与探活自愈；评论福袋误入商品评价页 / 短视频页 / 资料卡会逃生，评论发出即落盘临时单，面板重开失败按当前画面重扫图标；被系统清掉后待开奖单自动恢复、已在目标房直接结算不丢单；OCR 空闲自动释放识别器约 50MB、搜索页复用，切直播 tab 先纯无障碍探针，低内存更耐杀；下播页误入店铺 / 商城自动退回、9 宫格连麦房防误触、换房提速。0.7.123 及更早的微信直播加固、观看直播任务、黑屏看门狗、华为误点过滤、快手回房与无障碍不回弹全部保留。安卓 9.0 以上，华为 Mate 30 / P30（EMUI 10 / 鸿蒙 2~4）和新老安卓手机都能装。</p>
+    <p class="lead">首页先选平台（抖音原版 / 抖音极速版 / 快手 / 微信直播），再选跑法，点「开始挂机」就自动扫房找福袋、参与、记倒计时、到点回房开奖。0.7.125 新增「纯养号」跑法：不抽福袋，只刷推荐视频 / 看直播 / 逛抖音商城；养号点赞可设 <b>1~500 下</b>（常用 50/100/200/300/500 一键填），每下在画面安全区随机换位置，连点节奏与两轮间隔也能调。首次进首页 / 跑法编辑页会自动弹出<b>压暗高亮新手引导</b>（整屏压暗、只亮当前功能，可跳过，点「?」随时重看）。同时修复华为等机型关注页一直提示「刚没进到直播间，稍后重试」/ 进进出出、打开 App 被看门狗踢回抖音按不到停止、回房与同房多福袋/重校准等问题；0.7.124 及更早的全部修复继续保留。安卓 9.0 以上，华为 Mate 30 / P30（EMUI 10 / 鸿蒙 2~4）和新老安卓手机都能装。</p>
     <div class="actions">
-      <a class="btn" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk">下载安卓版通用包（29.2 MB）</a>
+      <a class="btn" href="https://github.com/tomato010316/guaji-releases/releases/latest/download/app-universal-release.apk">下载安卓版通用包（29.4 MB）</a>
       <a class="btn g" href="https://fudaiguaji.com">打开官网 fudaiguaji.com</a>
     </div>
-    <p style="font-size:13px;color:#8a90a8;margin-top:12px">安装时提示「未知来源 / 风险应用」属正常，点「仍要安装」。同一个通用包同时支持华为 / 鸿蒙、新老安卓手机和模拟器，不用分版本下载。</p>
+    <p style="font-size:13px;color:#8a90a8;margin-top:12px">安装时提示「未知来源 / 风险应用」属正常，点「仍要安装」。同一个通用包同时支持华为 / 鸿蒙、新老安卓手机和模拟器；官网主按钮另有 22.9 MB 的 arm64 轻量包，功能相同。</p>
   </section>
 
   <section class="sec soft" style="border-radius:22px;padding:26px 24px;margin-top:14px">
@@ -76,31 +79,44 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color
       <div>
         <ol class="steps">
           <li><b>先选平台</b>：抖音原版 / 抖音极速版 / 快手 / 微信直播，首页会检测本机可用平台（微信直播需手机装有微信 8.x）。抖音原版与极速版共用抖音跑法；快手使用独立简化跑法（0.7.109 起从顶部「关注 / 直播」入口进：关注页直播头像 / 直播页「好运来抽奖进行中」卡片，找不到才回退搜索兜底）。</li>
-          <li><b>再选跑法</b>：点一下胶囊＝切换跑法，<b>长按胶囊进入「跑法编辑页」</b>；「+ 新跑法」新建，「⇅」排序。每个平台各存各的跑法，切平台不互相覆盖。</li>
-          <li><b>最后点开始</b>：选好平台和跑法后点底部「开始挂机」；运行中用半透明悬浮球暂停/继续、切跑法、看今日战绩。</li>
+          <li><b>再选跑法</b>：点一下胶囊＝切换跑法，<b>长按胶囊进入「跑法编辑页」</b>；「+ 新跑法」新建，「排序」调整顺序。系统自带三套预设：<b>默认跑法（只抽福袋 · 极速）</b> / <b>养号跑法（抽福袋 + 养号）</b> / <b>纯养号</b>。每个平台各存各的跑法，切平台不互相覆盖。</li>
+          <li><b>最后点开始</b>：选好平台和跑法后点底部「开始挂机」；运行中用半透明悬浮球暂停/继续、切跑法、看今日战绩。挂机中打开 App 查看会礼貌暂停，切走自动继续。</li>
         </ol>
       </div>
-      <div class="shot"><img src="assets/shot-home.png" alt="0.7.124 首页：平台 → 跑法 → 开始挂机" width="1200" height="2000" loading="lazy"></div>
+      <div class="shot"><img src="assets/shot-home.png" alt="0.7.125 首页：平台 → 跑法 → 开始挂机" width="1200" height="2000" loading="lazy"></div>
     </div>
     <div class="cards" style="grid-template-columns:repeat(2,1fr);margin-top:20px">
-      <div class="card"><h3>跑哪些直播间</h3><p><b>单间 · 随机</b>：只在一间里换房找；<b>单间 · 指定</b>：只守贴链接的那一间；<b>多间 · 随机</b>：轮换扫房并同时盯多场（凑并行首选）；<b>多间 · 指定</b>：固定守几个直播间，贴分享链接即可，名字自动识别。</p></div>
-      <div class="card"><h3>找房入口怎么选</h3><p><b>关注页进</b>：从关注列表的直播头像进房，多为已关注主播，回房按昵称找更稳；<b>直播页进</b>：从直播流进陌生房间，覆盖面广，新版回房沿直播流按位置滑回并多扫一段防顺序重排。</p></div>
-      <div class="card"><h3>参与范围（是否入团花钻石）</h3><p><b>只抢关注</b>：要求关注主播/加粉丝团的福袋直接跳过，绝不入团、不花钻石；<b>随便抢</b>：陌生直播间也会试，可能走关注/入团流程花钻石，介意勿选。</p></div>
-      <div class="card"><h3>最容易踩的坑</h3><p><b>「直播页进 + 只抢关注」</b>是合法组合，但直播流里多为陌生/要粉丝团的房间，会被大量跳过、参与率很低（编辑页会提示）。想多参与改成「随便抢」；不想花钻石就用「关注页进 + 只抢关注」。</p></div>
-      <div class="card"><h3>并发与筛选</h3><p>同时盯几场可选<b>自动（最多 3 间）</b>或固定 2–6 场，建议先用自动；另有看播人数上限、奖品白/黑名单关键词（只留手机/抖币/渔具等）、进房后极致/养号节奏。</p></div>
-      <div class="card"><h3>设置收进高级设置</h3><p>「设置」只留开机自启和高级设置；工程参数、调试、校准、诊断统一收进「高级设置」。运行中切换平台会先确认并重启挂机。</p></div>
+      <div class="card"><h3>三种跑法模式</h3><p><b>只抽福袋 · 极速</b>：多余动作一个不做；<b>抽福袋 + 养号</b>：抽福袋优先，空闲时顺手养号；<b>纯养号</b>：完全不抽福袋，只刷推荐视频 / 看直播 / 逛抖音商城（只浏览不下单），首页显示「纯养号中」并隐藏福袋战果卡。</p></div>
+      <div class="card"><h3>点赞自定义 1~500 下</h3><p>每次点赞可手动填或点 <b>50 / 100 / 200 / 300 / 500</b> 快捷档；每一下都在画面安全区<b>随机换位置</b>（相邻点位自动错开），连点节奏（0.04~0.3 秒）与两轮间隔（自动加抖动）可调；评论只用安全短语、不抢福袋任务，小黄车只浏览不加购。</p></div>
+      <div class="card"><h3>新手引导：压暗 + 高亮</h3><p>首次进首页 / 跑法编辑页自动弹出：<b>整屏压暗不是卡住</b>，是只挖洞高亮当前讲的功能，旁边有箭头与说明卡；点「下一步」继续，右上角「跳过」直接关，点「?」随时重看（首页与编辑页各自记录，编辑页按平台分 8 步 / 4 步）。</p></div>
+      <div class="card"><h3>页面跑偏 / 关注页自愈</h3><p>误入团购、侧边栏、小程序自动退回；关注页新增无障碍「直播中」标签与多信号识别，OCR 漏认徽章也能留在关注页点头像进房；昵称裁剪加宽，回房不再因残字找不到主播。</p></div>
+      <div class="card"><h3>回房与多福袋</h3><p>参与后自动抓分享链接并落盘：带链接的在途单优先深链回房（约 3~8 秒），进程被清 / 重启后链接仍在；同房多枚福袋评论后重开不再点错面板；强制重校准失败会如实提示。</p></div>
+      <div class="card"><h3>细节修复</h3><p>检查更新离线立即提示；邀请码 / 兑换码本地先校验格式并给人话提示；会员时长明细按「正在生效 → 待生效 → 已过期」排序，1 小时体验卡等短时长不再显示横线；无障碍探活更快自愈。</p></div>
     </div>
   </section>
 
   <section class="sec">
-<h2>0.7.124 更新亮点</h2>
-<ul class="hi">
-<li><b>不再反复进出同一直播间</b>：预览卡 / 关注页死循环已修，预览卡无障碍提示明确时直接快进房，进房确认改用直播 Activity 与无障碍特征。</li>
-<li><b>无障碍掉线自动重挂与探活自愈</b>：修复更新后不自动重挂、重挂竞态与假在线空转，前台服务兜底保活。</li>
-<li><b>评论福袋全链路加固</b>：误入商品评价页 / 短视频页 / 资料卡自动逃生；评论发出即落盘临时在途单；评论后重开面板失败按当前画面重新定位福袋图标再点。</li>
-<li><b>被系统清掉不丢待开奖单</b>：迟到兜底确认在目标直播间时直接进结算；开奖双槽闹钟防单次杀进程断链；结算后本房直接换房省 20 秒。</li>
-<li><b>低内存更耐杀、进房换房更快</b>：OCR 空闲超 12 秒自动释放约 50MB 原生堆，搜索页复用，切直播 tab 先纯无障碍探针；9 宫格连麦房防误触，下播页误入店铺 / 商城自动退回。</li>
-</ul>
+    <h2>0.7.125 更新亮点</h2>
+    <ul class="hi">
+      <li><b>新增纯养号跑法</b>：刷推荐视频 / 看直播 / 逛抖音商城，不抽福袋；另有极速抽福袋、抽福袋 + 养号，共三种模式，按模式只显示用得上的设置。</li>
+      <li><b>养号点赞更好用</b>：1~500 下自定义 + 常用快捷档，每下安全区随机换点；连点节奏、两轮间隔可调，评论安全短语、小黄车只浏览不下单。</li>
+      <li><b>新手引导升级</b>：整屏压暗、挖洞高亮、箭头 + 说明卡；首次自动弹，可跳过，点「?」重看；返回键先收讲解。</li>
+      <li><b>修复华为关注页卡住</b>：新增无障碍「直播中」标签 + 多信号关注页判断、昵称裁剪加宽，不再一直提示「刚没进到直播间，稍后重试」或进进出出。</li>
+      <li><b>打开 App 不再被踢回抖音</b>：可安稳查看与按「停止挂机」，离开 App 自动续跑。</li>
+      <li><b>回房与稳定性</b>：深链回房 3~8 秒、重启不丢链接；同房多福袋不点错；重校准失败如实提示；检查更新/邀请码/兑换码/时长明细等细节修复。</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <div class="community">
+      <div>
+        <span class="ey">用户交流群</span>
+        <h2>用的人都在群里，<br>卡住了一句话就有人回</h2>
+        <ul>
+          <li><b>免费时长兑换码</b>：群里不定期发，新人也抢得到</li>
+          <li><b>新版优先体验</b>：新功能先发群里跑几天，稳了再上官网</li>
+          <li><b>跑不起来直接问</b>：截图或诊断包丢群里，不用等客服排期</li>
+        </ul>
         <p style="margin-top:16px;font-size:13px;color:#8c93ad">群二维码由官网后台维护，7 天自动换一张；扫不进来说明群满了，加微信 <b style="color:#dfe2f2">IDONTKOWE</b>。</p>
       </div>
       <div class="qr">
